@@ -7,7 +7,7 @@ Structured learning course in English.
 ![category](https://img.shields.io/badge/category-education-blue?style=flat-square)
 ![language](https://img.shields.io/badge/language-EN-blue?style=flat-square)
 ![level](https://img.shields.io/badge/level-university-blue?style=flat-square)
-![subject](https://img.shields.io/badge/subject-Electrical%20Engineering-blue?style=flat-square)
+![subject](https://img.shields.io/badge/subject-Electrical%20Engineering%20and%20Information%20Technology-blue?style=flat-square)
 ![modules](https://img.shields.io/badge/modules-31-blue?style=flat-square)
 ![lessons](https://img.shields.io/badge/lessons-171-blue?style=flat-square)
 ![license](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-green?style=flat-square)
@@ -15,9 +15,9 @@ Structured learning course in English.
 
 **[Open course](https://monowlith-com.github.io/learning-courses/?course=university_electrical-engineering&module=M1&lesson=L1&syslang=en&doclang=en&theme=light)**
 
-[Course overview](https://monowlith-com.github.io/learning-courses/?syslang=en&doclang=de&theme=light)
+[Course overview](https://monowlith-com.github.io/learning-courses/?syslang=en&doclang=en&theme=light)
 
-[Monowlith – Home](https://monowlith-com.github.io/?syslang=en&doclang=de&theme=light)
+[Monowlith – Home](https://monowlith-com.github.io/?syslang=en&doclang=en&theme=light)
 
 ## Overview
 
@@ -32,7 +32,7 @@ This course contains 171 lessons in 31 modules. Study in sequence or use the mat
 | Field | Meaning |
 |---|---|
 | `document_id` | Unique document identifier across courses |
-| `series_id` | ID of the first course document |
+| `series_id` | ID of the series anchor (numbered structure: course overview) |
 | `series_part` | Consecutive position starting at 1 |
 | `document_version` | Document version |
 | `language`, `study_level` | Language and education level |
@@ -47,7 +47,7 @@ This course contains 171 lessons in 31 modules. Study in sequence or use the mat
 - `data/` – JavaScript data for the reader
 - `media/img/` – course images
 - `docs/` – public documentation
-- `master/` – Markdown lessons, appendices and companion pages
+- `master/` – numbered Markdown documents in reading order: introduction, overview, lessons, study path and sources
 
 </details>
 
