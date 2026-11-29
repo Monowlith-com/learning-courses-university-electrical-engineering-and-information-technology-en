@@ -2,9 +2,9 @@
 document_id: university_electrical_engineering_en:sources
 series_id: university_electrical_engineering_en:M1-L1
 series_part: 175
-document_version: 0.1.24
+document_version: 0.1.25
 created: '2026-11-19'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Sources
 author: Stephan Kühn
 document_type: Supporting material
@@ -80,6 +80,11 @@ For M29: ETH Zurich, Computers and Networks (internal Monowlith curriculum group
 For M30: ETH Zurich, Communication (internal Monowlith curriculum group G6), supplemented by MIT OpenCourseWare, Universität Stuttgart and ITU-T G Supplement 39.
 
 For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curriculum group G8), and TUM (internal Monowlith curriculum group G9), supplemented by The Turing Way and NIST/SEMATECH.
+
+## Subject references for the introduction {#S3}
+
+- [Computer History Museum – The Silicon Engine: Timeline](https://www.computerhistory.org/siliconengine/timeline/) · 1947 entry: demonstration of the point-contact transistor · Last accessed: 2026-11-29 · Content verified: 2026-11-29 · [Introduction](10-Introduction.md)
+- [IEA – Electricity Grids and Secure Energy Transitions: Executive summary (2023)](https://www.iea.org/reports/electricity-grids-and-secure-energy-transitions/executive-summary) · Executive summary: flexible, modernised and digital grids with variable generation · Last accessed: 2026-11-29 · Content verified: 2026-11-29 · [Introduction](10-Introduction.md)
 
 ## Teaching Sources by Lesson {#S2}
 
@@ -222,7 +227,7 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 ### [M4-L5 – Maxwell's Equations and Wave Propagation](30-M04-L05.md)
 
-- [OpenStax – University Physics Volume 2, § 16.1 Maxwell’s Equations and Electromagnetic Waves](https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves) · Relationship between the four field equations. · Last accessed: 2026-11-22
+- [OpenStax – University Physics Volume 2, § 16.1 Maxwell’s Equations and Electromagnetic Waves](https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves) · Relationship between the four field equations. · Also for [Introduction](10-Introduction.md) · Last accessed: 2026-11-29 · Content verified: 2026-11-29
 - [OpenStax – University Physics Volume 2, § 16.2 Plane Electromagnetic Waves](https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves) · Wave equation, field directions and wavelength. · Last accessed: 2026-11-22
 - [OpenStax – University Physics Volume 2, § 16.3 Energy Carried by Electromagnetic Waves](https://openstax.org/books/university-physics-volume-2/pages/16-3-energy-carried-by-electromagnetic-waves) · Poynting vector and mean power flux density. · Last accessed: 2026-11-22
 
