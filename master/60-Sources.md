@@ -32,34 +32,34 @@ This directory brings together curricular evidence and teaching sources for the 
 ## Curricular Origins {#S1}
 
 - [KIT – B.Sc. Elektrotechnik und Informationstechnik, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · SPO 2023, section 12.41, p. 96: Lineare Elektrische Netze (M-ETIT-106417); retrieved edition, not evidence for winter semester 2026/27 · Last accessed: 2026-11-25
-- [TUM – B.Sc. Elektrotechnik und Informationstechnik, Modulhandbuch 23.07.2025](https://www.cit.tum.de/fileadmin/w00byx/cit/Studium/Studiengaenge/Bachelor_Elektrotechnik_Informationstechnik/Modulhandbuch_Studiengang_BSEI_2025-07-23.pdf), Schaltungstheorie [EI00130], S. 18–20 · Last accessed: 2026-11-25
+- [TUM – B.Sc. Elektrotechnik und Informationstechnik, Modulhandbuch 23.07.2025](https://www.cit.tum.de/fileadmin/w00byx/cit/Studium/Studiengaenge/Bachelor_Elektrotechnik_Informationstechnik/Modulhandbuch_Studiengang_BSEI_2025-07-23.pdf) · Schaltungstheorie [EI00130], S. 18–20 · Last accessed: 2026-11-25
 
 
-For the Bachelor’s elective module M9: [KIT – Elektrische Antriebe and Leistungselektronik](https://www.eti.kit.edu/studium_ems.php) · Module M-ETIT-107222 in KIT-B summer semester 2026, p. 26; curriculum evidence · Last accessed: 2026-11-25
+- [KIT – Elektrische Antriebe and Leistungselektronik](https://www.eti.kit.edu/studium_ems.php) · For the Bachelor’s elective module M9: Module M-ETIT-107222 in KIT-B summer semester 2026, p. 26; curriculum evidence · Last accessed: 2026-11-25
 
-For the Bachelor’s elective module M10: [KIT – Elektrische Energienetze](https://www.ieh.kit.edu/2448_bee.php) · Module M-ETIT-107224 in KIT-B summer semester 2026, p. 26; curriculum evidence · Last accessed: 2026-11-25
+- [KIT – Elektrische Energienetze](https://www.ieh.kit.edu/2448_bee.php) · For the Bachelor’s elective module M10: Module M-ETIT-107224 in KIT-B summer semester 2026, p. 26; curriculum evidence · Last accessed: 2026-11-25
 
-For the Bachelor’s elective module M11: [KIT – B.Sc. Elektrotechnik and Informationstechnik](https://www.etit.kit.edu/bachelor_etit.php) · Programme overview; module M-ETIT-106519 in KIT-B summer semester 2026, p. 26 · Last accessed: 2026-11-25
+- [KIT – B.Sc. Elektrotechnik and Informationstechnik](https://www.etit.kit.edu/bachelor_etit.php) · For the Bachelor’s elective module M11: Programme overview; module M-ETIT-106519 in KIT-B summer semester 2026, p. 26 · Last accessed: 2026-11-25
 
-For the Bachelor’s elective module M12: [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · section 12.26, `M-ETIT-106669` (curriculum evidence) · Last accessed: 2026-11-25
+- [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · For the Bachelor’s elective module M12: section 12.26, `M-ETIT-106669` (curriculum evidence) · Last accessed: 2026-11-25
 
-For M13: [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · section 12.46, `M-ETIT-106373` (curriculum evidence); the individual lessons are editorially structured · Last accessed: 2026-11-25
+- [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · For M13: section 12.46, `M-ETIT-106373` (curriculum evidence); the individual lessons are editorially structured · Last accessed: 2026-11-25
 
-For M14: [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · section 12.48, `M-ETIT-107171` (curriculum evidence); the individual lessons are editorially structured · Last accessed: 2026-11-25
+- [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · For M14: section 12.48, `M-ETIT-107171` (curriculum evidence); the individual lessons are editorially structured · Last accessed: 2026-11-25
 
-For M15: [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · section 12.64, `M-ETIT-105356` (Seminar) (curriculum evidence); the lessons and model cases are original · Last accessed: 2026-11-25
+- [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · For M15: section 12.64, `M-ETIT-105356` (Seminar) (curriculum evidence); the lessons and model cases are original · Last accessed: 2026-11-25
 
-For M16: [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · section 12.65, `M-ETIT-106365` (curriculum evidence); the lessons and measurement chain models are original · Last accessed: 2026-11-25
+- [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · For M16: section 12.65, `M-ETIT-106365` (curriculum evidence); the lessons and measurement chain models are original · Last accessed: 2026-11-25
 
-For M17: [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · section 12.49, `M-ETIT-106364` (curriculum evidence); modulation and channel experiments are original computational models · Last accessed: 2026-11-25
+- [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · For M17: section 12.49, `M-ETIT-106364` (curriculum evidence); modulation and channel experiments are original computational models · Last accessed: 2026-11-25
 
-For M18: [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · section 12.1, `M-ETIT-106962` (curriculum evidence); free-space path loss according to ITU-R P.525-5, supplementary antenna teaching by MIT OpenCourseWare and Virginia Tech · Last accessed: 2026-11-25
+- [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · For M18: section 12.1, `M-ETIT-106962` (curriculum evidence); free-space path loss according to ITU-R P.525-5, supplementary antenna teaching by MIT OpenCourseWare and Virginia Tech · Last accessed: 2026-11-25
 
-For M19: [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · section 12.22, `M-ETIT-107173` (curriculum evidence); supplementary optics and photonics teaching by MIT OpenCourseWare, EPFL and Fiber Optic Association · Last accessed: 2026-11-25
+- [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · For M19: section 12.22, `M-ETIT-107173` (curriculum evidence); supplementary optics and photonics teaching by MIT OpenCourseWare, EPFL and Fiber Optic Association · Last accessed: 2026-11-25
 
-For M20: [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · section 12.43, `M-ETIT-106679` (curriculum evidence); supplementary teaching by MIT OpenCourseWare, Stony Brook University, PhysioNet and PPG review by Park et al · Last accessed: 2026-11-25
+- [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · For M20: section 12.43, `M-ETIT-106679` (curriculum evidence); supplementary teaching by MIT OpenCourseWare, Stony Brook University, PhysioNet and PPG review by Park et al · Last accessed: 2026-11-25
 
-For M21: [ETH – Communications, Control, and Signal Processing](https://ethz.ch/content/dam/ethz/special-interest/itet/department/Studies/Bachelor/specializations/Communications_Control_Signal_Processing.pdf) · p. 2: Control Systems (227-0103-00L); internal Monowlith mapping G1/G2, not semester-specific evidence; supplementary Åström/Murray and MIT OpenCourseWare · Last accessed: 2026-11-25
+- [ETH – Communications, Control, and Signal Processing](https://ethz.ch/content/dam/ethz/special-interest/itet/department/Studies/Bachelor/specializations/Communications_Control_Signal_Processing.pdf) · For M21: p. 2: Control Systems (227-0103-00L); internal Monowlith mapping G1/G2, not semester-specific evidence; supplementary Åström/Murray and MIT OpenCourseWare · Last accessed: 2026-11-25
 
 For M22: ETH Zurich, Electric Energy Engineering (internal Monowlith curriculum group G3), supplemented by MIT 6.685 and 6.622.
 
@@ -115,14 +115,14 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 ### [M1-L5 – Capacitors, Inductors and Transient Responses](30-M01-L05.md)
 
-- [OpenStax, University Physics Volume 2, § 10.5 – RC Circuits](https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits) · charging, discharging and the RC time constant · Last accessed: 2026-11-22
+- [OpenStax, University Physics Volume 2, § 10.5 – RC Circuits](https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits) · [M01-L05](30-M01-L05.md): charging, discharging and the RC time constant; [M02-L03](30-M02-L03.md): first-order differential equations, discharge and time constant; [M02-L07](30-M02-L07.md): capacitor charging and time constant · Last accessed: 2026-11-22
 - [OpenStax, University Physics Volume 2, § 14.4 – RL Circuits](https://openstax.org/books/university-physics-volume-2/pages/14-4-rl-circuits) · RL step response and time constant · Last accessed: 2026-11-22
 - [MIT OpenCourseWare, 6.002 Circuits and Electronics – Lecture Notes](https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/lecture-notes/) · Lecture 12 on capacitors and first-order systems · Last accessed: 2026-11-22
 
 ### [M1-L6 – Sinusoidal Alternating Current and Complex Impedance](30-M01-L06.md)
 
 - [MIT OpenCourseWare, 6.002 Circuits and Electronics – Lecture Notes](https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/lecture-notes/) · Lectures 16–18 on sinusoidal steady state, impedance and filters · Last accessed: 2026-11-22
-- [OpenStax, University Physics Volume 2, § 15.2 – Simple AC Circuits](https://openstax.org/books/university-physics-volume-2/pages/15-2-simple-ac-circuits) · individual components and phase relations · Last accessed: 2026-11-22
+- [OpenStax, University Physics Volume 2, § 15.2 – Simple AC Circuits](https://openstax.org/books/university-physics-volume-2/pages/15-2-simple-ac-circuits) · [M01-L06](30-M01-L06.md): individual components and phase relations; [M02-L04](30-M02-L04.md): sinusoidal quantities, RMS values and phase relationships · Last accessed: 2026-11-22
 - [OpenStax, University Physics Volume 2, § 15.3 – RLC Series Circuits with AC](https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac) · impedance and phase relations in RLC series circuits · Last accessed: 2026-11-22
 
 ### [M1-L7 – AC Power, Frequency Response and Resonance](30-M01-L07.md)
@@ -143,12 +143,10 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 ### [M2-L3 – Calculus and Differential Equations for Time-Dependent Models](30-M02-L03.md)
 
-- [OpenStax, University Physics Volume 2, § 10.5 – RC Circuits](https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits) · first-order differential equations, discharge and time constant · Last accessed: 2026-11-22
 
 ### [M2-L4 – Complex Numbers, Sinusoidal Functions and Phasors](30-M02-L04.md)
 
 - [OpenStax, Precalculus 2e, § 8.5 – Polar Form of Complex Numbers](https://openstax.org/books/precalculus-2e/pages/8-5-polar-form-of-complex-numbers) · Cartesian and polar representations and division in polar form · Last accessed: 2026-11-22
-- [OpenStax, University Physics Volume 2, § 15.2 – Simple AC Circuits](https://openstax.org/books/university-physics-volume-2/pages/15-2-simple-ac-circuits) · sinusoidal quantities, RMS values and phase relationships · Last accessed: 2026-11-22
 
 ### [M2-L5 – Vector Calculus and Spatial Derivatives](30-M02-L05.md)
 
@@ -164,12 +162,11 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 ### [M2-L7 – Computational Experiments and Programming](30-M02-L07.md)
 
 - [OpenStax, Calculus Volume 2, § 4.2 – Direction Fields and Numerical Methods](https://openstax.org/books/calculus-volume-2/pages/4-2-direction-fields-and-numerical-methods) · explicit Euler method and comparison with analytical solutions · Last accessed: 2026-11-22
-- [OpenStax, University Physics Volume 2, § 10.5 – RC Circuits](https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits) · capacitor charging and time constant · Last accessed: 2026-11-22
 
 ### [M3-L1 – Conductivity, Charge Carriers and Semiconductors](30-M03-L01.md)
 
 - [OpenStax, University Physics Volume 3, § 9.6 “Semiconductors and Doping”](https://openstax.org/books/university-physics-volume-3/pages/9-6-semiconductors-and-doping) · conduction band, holes and doping · Last accessed: 2026-11-22
-- [MIT OpenCourseWare, 6.012 “Microelectronic Devices and Circuits”, lecture notes](https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2005/pages/lecture-notes/) · charge carriers, drift and semiconductor fundamentals · Last accessed: 2026-11-22
+- [MIT OpenCourseWare, 6.012 “Microelectronic Devices and Circuits”, lecture notes](https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2005/pages/lecture-notes/) · [M03-L01](30-M03-L01.md): charge carriers, drift and semiconductor fundamentals; [M03-L03](30-M03-L03.md): MOSFET characteristics, BJT equivalent models and amplifier stages · Last accessed: 2026-11-22
 
 ### [M3-L2 – PN Junction, Diode and Rectification](30-M03-L02.md)
 
@@ -178,7 +175,6 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 ### [M3-L3 – Transistors as Switches and Amplifiers](30-M03-L03.md)
 
-- [MIT OpenCourseWare, 6.012 “Microelectronic Devices and Circuits”, lecture notes](https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2005/pages/lecture-notes/) · MOSFET characteristics, BJT equivalent models and amplifier stages · Last accessed: 2026-11-22
 - [MIT OpenCourseWare, 6.002 “Circuits and Electronics”, lectures 5, 9 and 10](https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/lecture-notes/) · switch model, large-signal operation and small-signal gain · Last accessed: 2026-11-22
 
 ### [M3-L4 – Operational Amplifiers and Analogue Signal Conditioning](30-M03-L04.md)
@@ -247,7 +243,7 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 ### [M5-L3 – Fourier Analysis, Spectra and Frequency Response](30-M05-L03.md)
 
 - [MIT OpenCourseWare, 6.003 Signals and Systems, Lecture 16: Fourier Transform](https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/resources/mit6_003f11_lec16/) · transform and frequency representation · Last accessed: 2026-11-22
-- [MIT OpenCourseWare, 6.003 Signals and Systems, Lecture Notes](https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/pages/lecture-notes/) · units 9 and 17–19 on frequency response and discrete frequency representations · Last accessed: 2026-11-22
+- [MIT OpenCourseWare, 6.003 Signals and Systems, Lecture Notes](https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/pages/lecture-notes/) · [M05-L03](30-M05-L03.md): units 9 and 17–19 on frequency response and discrete frequency representations; [M05-L05](30-M05-L05.md): units 18 and 22 on discrete frequency response and quantisation · Last accessed: 2026-11-22
 
 ### [M5-L4 – Laplace and Z Transforms as System Tools](30-M05-L04.md)
 
@@ -257,7 +253,6 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 ### [M5-L5 – Sampling, Aliasing and Digital Filters](30-M05-L05.md)
 
 - [MIT OpenCourseWare, 6.003 Signals and Systems, Lecture 21: Sampling](https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/resources/mit6_003f11_lec21/) · sampling theorem, spectral replicas and reconstruction · Last accessed: 2026-11-22
-- [MIT OpenCourseWare, 6.003 Signals and Systems, Lecture Notes](https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/pages/lecture-notes/) · units 18 and 22 on discrete frequency response and quantisation · Last accessed: 2026-11-22
 
 ### [M5-L6 – Random Signals, Noise and Signal Quality](30-M05-L06.md)
 
@@ -279,24 +274,20 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 ### [M6-L3 – Models and Identification from a Step Response](30-M06-L03.md)
 
-- [APMonitor Dynamics and Control, First Order Plus Dead Time](https://apmonitor.com/pdc/index.php/Main/FirstOrderSystems) · model equation, process gain, time constant and graphical selection of parameters; Note: The displayed inverse Laplace transform has an erroneous exponent; use the step response in lesson M6-L3 · Last accessed: 2026-11-25
+- [APMonitor Dynamics and Control, First Order Plus Dead Time](https://apmonitor.com/pdc/index.php/Main/FirstOrderSystems) · [M06-L03](30-M06-L03.md): model equation, process gain, time constant and graphical selection of parameters; Note: The displayed inverse Laplace transform has an erroneous exponent; use the step response in lesson M6-L3; [M06-L06](30-M06-L06.md): analytical first-order model and the influence of process parameters. Temperature values and the Python comparison are original learning examples; Note: The displayed inverse Laplace transform has an erroneous exponent; use the step response in lesson M6-L3 · Last accessed: 2026-11-25
 - [Engineering LibreTexts, Mechatronics, § 3.3 – The First and Second Order System Responses and Associated Pole Locations](https://eng.libretexts.org/Bookshelves/Introductory_Engineering/Mechatronics%3A_Fundamentals_Design_Integration_and_Validation_%28Zhu%29/03%3A_System_Responses_and_Controls/3.03%3A_The_First_and_Second_Order_System_Responses_and_Associated_Pole_Locations) · reference for checking the response and time constant · Last accessed: 2026-11-22
 
 ### [M6-L4 – Open- and Closed-Loop Control](30-M06-L04.md)
 
 - [MIT OpenCourseWare, 16.30 Feedback Control Systems, Lecture 24 – Closed-Loop System Analysis](https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec24/) · feedback and closed-loop analysis · Last accessed: 2026-11-22
-- [Engineering LibreTexts, Introduction to Control Systems, § 3.3 – PI, PD, and PID Controllers](https://storage.downloads.libretexts.org/pdf/eng-24380/Full.pdf?response-content-disposition=attachment%3B+filename%3D%22Full.pdf%22&v=750ed38e56e6cec541c00850e4c560e8-2) · controllers and control action; Alternative reference: Kamran Iqbal, Introduction to Control Systems, PDF, section 3.3; controller structure and filtered derivative action. Note: the proportional term in the web text extract lacks the factor e(t); visual PDF verification was unavailable. The controller equations in lesson M6-L5 are authoritative here · Last accessed: 2026-11-25
+- [Engineering LibreTexts, Introduction to Control Systems, § 3.3 – PI, PD, and PID Controllers](https://storage.downloads.libretexts.org/pdf/eng-24380/Full.pdf?response-content-disposition=attachment%3B+filename%3D%22Full.pdf%22&v=750ed38e56e6cec541c00850e4c560e8-2) · [M06-L04](30-M06-L04.md): controllers and control action; Alternative reference: Kamran Iqbal, Introduction to Control Systems, PDF, section 3.3; controller structure and filtered derivative action. Note: the proportional term in the web text extract lacks the factor e(t); visual PDF verification was unavailable. The controller equations in lesson M6-L5 are authoritative here; [M06-L05](30-M06-L05.md): control laws and filtered differentiation; Alternative reference: Kamran Iqbal, Introduction to Control Systems, PDF, section 3.3; controller structure and filtered derivative action. Note: the proportional term in the web text extract lacks the factor e(t); visual PDF verification was unavailable. The controller equations in lesson M6-L5 are authoritative here; [M06-L06](30-M06-L06.md): structural comparison of controllers; Alternative reference: Kamran Iqbal, Introduction to Control Systems, PDF, section 3.3; controller structure and filtered derivative action. Note: the proportional term in the web text extract lacks the factor e(t); visual PDF verification was unavailable. The controller equations in lesson M6-L5 are authoritative here · Last accessed: 2026-11-25
 
 ### [M6-L5 – Stability and Introduction to Controllers](30-M06-L05.md)
 
-- [Engineering LibreTexts, Introduction to Control Systems, § 3.3 – PI, PD, and PID Controllers](https://storage.downloads.libretexts.org/pdf/eng-24380/Full.pdf?response-content-disposition=attachment%3B+filename%3D%22Full.pdf%22&v=750ed38e56e6cec541c00850e4c560e8-2) · control laws and filtered differentiation; Alternative reference: Kamran Iqbal, Introduction to Control Systems, PDF, section 3.3; controller structure and filtered derivative action. Note: the proportional term in the web text extract lacks the factor e(t); visual PDF verification was unavailable. The controller equations in lesson M6-L5 are authoritative here · Last accessed: 2026-11-25
-- [MIT OpenCourseWare, 16.30 Feedback Control Systems – Lecture Notes](https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/pages/lecture-notes/) · Lectures 2, 23 and 24 on poles, integrator limiting and closed loops · Last accessed: 2026-11-22
+- [MIT OpenCourseWare, 16.30 Feedback Control Systems – Lecture Notes](https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/pages/lecture-notes/) · [M06-L05](30-M06-L05.md): Lectures 2, 23 and 24 on poles, integrator limiting and closed loops; [M06-L06](30-M06-L06.md): Lectures 23 and 24 on integrator limiting and closed loops · Last accessed: 2026-11-22
 
 ### [M6-L6 – Temperature Control Case Study](30-M06-L06.md)
 
-- [MIT OpenCourseWare, 16.30 Feedback Control Systems – Lecture Notes](https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/pages/lecture-notes/) · Lectures 23 and 24 on integrator limiting and closed loops · Last accessed: 2026-11-22
-- [Engineering LibreTexts, Introduction to Control Systems, § 3.3 – PI, PD, and PID Controllers](https://storage.downloads.libretexts.org/pdf/eng-24380/Full.pdf?response-content-disposition=attachment%3B+filename%3D%22Full.pdf%22&v=750ed38e56e6cec541c00850e4c560e8-2) · structural comparison of controllers; Alternative reference: Kamran Iqbal, Introduction to Control Systems, PDF, section 3.3; controller structure and filtered derivative action. Note: the proportional term in the web text extract lacks the factor e(t); visual PDF verification was unavailable. The controller equations in lesson M6-L5 are authoritative here · Last accessed: 2026-11-25
-- [APMonitor Dynamics and Control, First Order Plus Dead Time](https://apmonitor.com/pdc/index.php/Main/FirstOrderSystems) · analytical first-order model and the influence of process parameters. Temperature values and the Python comparison are original learning examples; Note: The displayed inverse Laplace transform has an erroneous exponent; use the step response in lesson M6-L3 · Last accessed: 2026-11-25
 
 ### [M7-L1 – Electric Power Supply and Power Balances](30-M07-L01.md)
 
@@ -305,12 +296,11 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 ### [M7-L2 – Three-Phase Systems, Star and Delta](30-M07-L02.md)
 
-- [J. L. Kirtley, MIT 6.061, Polyphase Networks](https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/c6393a58319200a5344752de0cf47ec4_MIT6_061S11_ch3.pdf) · J. L. Kirtley, MIT 6.061, Polyphase Networks (PDF, title page inspected); Thematic relevance to lesson: S1: Three phases with fixed phase relationships · Last accessed: 2026-11-22
+- [J. L. Kirtley, MIT 6.061, Polyphase Networks](https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/c6393a58319200a5344752de0cf47ec4_MIT6_061S11_ch3.pdf) · [M07-L02](30-M07-L02.md): J. L. Kirtley, MIT 6.061, Polyphase Networks (PDF, title page inspected); Thematic relevance to lesson: S1: Three phases with fixed phase relationships; [M07-L03](30-M07-L03.md): Thematic relevance to lesson: S1: Two windings with coupled flux (PDF, title page inspected) · Last accessed: 2026-11-22
 
 ### [M7-L3 – Transformers and Voltage Conversion](30-M07-L03.md)
 
 - [OpenStax, University Physics Volume 2, Transformers](https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers) · OpenStax, University Physics Volume 2, Transformers; Subject relevance: transformer and coupled windings (S1: Two windings with coupled flux) · Last accessed: 2026-11-22
-- [J. L. Kirtley, MIT 6.061, Polyphase Networks](https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/c6393a58319200a5344752de0cf47ec4_MIT6_061S11_ch3.pdf) · Thematic relevance to lesson: S1: Two windings with coupled flux (PDF, title page inspected) · Last accessed: 2026-11-22
 
 ### [M7-L4 – Overview of Electrical Machines](30-M07-L04.md)
 
@@ -319,39 +309,34 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 ### [M7-L5 – Lines, Loads and Simplified Network Models](30-M07-L05.md)
 
-- [J. L. Kirtley, MIT 6.061, AC Power Flow in Linear Networks](https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/9cf8de165233601f547b284cee5c2131_MIT6_061S11_ch2.pdf) · J. L. Kirtley, MIT 6.061, AC Power Flow in Linear Networks (PDF, title page inspected); Thematic relevance to lesson: S1: The radial two-bus case · Last accessed: 2026-11-22
+- [J. L. Kirtley, MIT 6.061, AC Power Flow in Linear Networks](https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/9cf8de165233601f547b284cee5c2131_MIT6_061S11_ch2.pdf) · [M07-L05](30-M07-L05.md): J. L. Kirtley, MIT 6.061, AC Power Flow in Linear Networks (PDF, title page inspected); Thematic relevance to lesson: S1: The radial two-bus case; [M07-L06](30-M07-L06.md): J. L. Kirtley, MIT 6.061, AC Power Flow in Linear Networks (PDF, title page inspected); Thematic relevance to lesson: S2: Power balance using phasors · Last accessed: 2026-11-22
 - [J. L. Kirtley, MIT 6.061, Introduction to Symmetrical Components](https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/7603169f5d8514b769a46fa900b79a57_MIT6_061S11_ch4.pdf) · Thematic relevance to lesson: S4: Scope and idealised fault cases (PDF, title page inspected) · Last accessed: 2026-11-22
 
 ### [M7-L6 – Power Supply System Case Study](30-M07-L06.md)
 
-- [J. L. Kirtley, MIT 6.061, AC Power Flow in Linear Networks](https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/9cf8de165233601f547b284cee5c2131_MIT6_061S11_ch2.pdf) · J. L. Kirtley, MIT 6.061, AC Power Flow in Linear Networks (PDF, title page inspected); Thematic relevance to lesson: S2: Power balance using phasors · Last accessed: 2026-11-22
 - [J. L. Kirtley, MIT 6.061, Introduction to Load Flow](https://www.ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/2f9042dd664b5bd07e4b5d4cb4930062_MIT6_061S11_ch5.pdf) · Thematic relevance to lesson: S1: Model and comparison question (PDF, title page inspected) · Last accessed: 2026-11-22
 
 ### [M8-L1 – Requirements, Sources and the Project Question](30-M08-L01.md)
 
 - [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · Section 12.57, project work (M-ETIT-106629); curriculum evidence · Last accessed: 2026-11-25
 - [TUM, Electrical Engineering and Information Technology study guide](https://www.cit.tum.de/fileadmin/w00byx/cit/Studium/Studiengaenge/Bachelor_Elektrotechnik_Informationstechnik/Studienfuehrer_Bachelor_EI.pdf) · §§ 5.6–5.7 on engineering practice and the bachelor’s thesis · Last accessed: 2026-11-22
-- [NASA Systems Engineering Handbook, Appendix D](https://www.nasa.gov/reference/appendix-d-requirements-verification-matrix/) · unambiguous linking of requirements and evidence · Last accessed: 2026-11-22
+- [NASA Systems Engineering Handbook, Appendix D](https://www.nasa.gov/reference/appendix-d-requirements-verification-matrix/) · [M08-L01](30-M08-L01.md): unambiguous linking of requirements and evidence; [M08-L04](30-M08-L04.md): traceability to evidence and verification methods · Last accessed: 2026-11-22
 
 ### [M8-L2 – Design of the Measurement Chain and Control Plant](30-M08-L02.md)
 
-- [Åström and Murray, Feedback Systems](https://www.cds.caltech.edu/~murray/FBS/) · chapters on dynamic models and PID control · Last accessed: 2026-11-22
+- [Åström and Murray, Feedback Systems](https://www.cds.caltech.edu/~murray/FBS/) · [M08-L02](30-M08-L02.md): chapters on dynamic models and PID control; [M08-L03](30-M08-L03.md): dynamic models, feedback control and numerical experiments; [M08-L04](30-M08-L04.md): transfer functions and linear feedback loops (overview/metadata page accessed); [M09-L05](30-M09-L05.md): Thematic relevance to lesson: S2: PI control and saturation (overview/metadata page) · Last accessed: 2026-11-22
 - [JCGM 100:2008, Guide to the Expression of Uncertainty in Measurement](https://www.bipm.org/en/doi/10.59161/jcgm100-2008e) · measurement model, input quantities and uncertainty · Last accessed: 2026-11-22
 
 ### [M8-L3 – Simulation, Reference Values and Measurement Data](30-M08-L03.md)
 
-- [National Academies, Reproducibility and Replicability in Science](https://www.nationalacademies.org/read/25303/chapter/3) · summary on computational reproducibility with the same inputs, computational steps and conditions · Last accessed: 2026-11-22
-- [Åström and Murray, Feedback Systems](https://www.cds.caltech.edu/~murray/FBS/) · dynamic models, feedback control and numerical experiments · Last accessed: 2026-11-22
+- [National Academies, Reproducibility and Replicability in Science](https://www.nationalacademies.org/read/25303/chapter/3) · [M08-L03](30-M08-L03.md): summary on computational reproducibility with the same inputs, computational steps and conditions; [M08-L05](30-M08-L05.md): summary on reproducible computational studies · Last accessed: 2026-11-22
 
 ### [M8-L4 – Model Validation and Troubleshooting](30-M08-L04.md)
 
-- [Åström and Murray, Feedback Systems](https://www.cds.caltech.edu/~murray/FBS/) · transfer functions and linear feedback loops (overview/metadata page accessed) · Last accessed: 2026-11-22
-- [NASA Systems Engineering Handbook, Appendix D](https://www.nasa.gov/reference/appendix-d-requirements-verification-matrix/) · traceability to evidence and verification methods · Last accessed: 2026-11-22
 
 ### [M8-L5 – Technical Reporting and Reproducibility](30-M08-L05.md)
 
 - [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · Sections 12.57 and 13.31, project work and good scientific practice (T-HOC-114432); curriculum evidence · Last accessed: 2026-11-25
-- [National Academies, Reproducibility and Replicability in Science](https://www.nationalacademies.org/read/25303/chapter/3) · summary on reproducible computational studies · Last accessed: 2026-11-22
 - [JCGM 100:2008, Guide to the Expression of Uncertainty in Measurement](https://www.bipm.org/en/doi/10.59161/jcgm100-2008e) · scope and documentation of measurement uncertainty (overview/metadata page accessed); PDF not reviewed · Last accessed: 2026-11-22
 
 ### [M9-L1 – Motor, Load and Mechanical Operating Point](30-M09-L01.md)
@@ -362,43 +347,35 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 ### [M9-L2 – Power Semiconductors and Switching States](30-M09-L02.md)
 
-- [MIT OpenCourseWare, 6.334 Power Electronics, lecture notes](https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/pages/lecture-notes/) · Chapters 1, 5, 11 and 13 · Last accessed: 2026-11-22
+- [MIT OpenCourseWare, 6.334 Power Electronics, lecture notes](https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/pages/lecture-notes/) · [M09-L02](30-M09-L02.md): Chapters 1, 5, 11 and 13; [M09-L03](30-M09-L03.md): Chapters 5 and 8; [M09-L04](30-M09-L04.md): Chapters 3, 9 and 15; [M09-L05](30-M09-L05.md): Chapter 8 · Last accessed: 2026-11-22
 
 ### [M9-L3 – DC/DC Converters and Pulse-Width Modulation](30-M09-L03.md)
 
-- [MIT OpenCourseWare, 6.334 Power Electronics, lecture notes](https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/pages/lecture-notes/) · Chapters 5 and 8 · Last accessed: 2026-11-22
 
 ### [M9-L4 – Inverters and Machine Supplies](30-M09-L04.md)
 
-- [MIT OpenCourseWare, 6.334 Power Electronics, lecture notes](https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/pages/lecture-notes/) · Chapters 3, 9 and 15 · Last accessed: 2026-11-22
 - [MIT OpenCourseWare, 6.685 Electric Machines, course notes](https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/course-notes/) · Chapters 4, 8 and 10 · Last accessed: 2026-11-22
 
 ### [M9-L5 – Simulation of a Drive System](30-M09-L05.md)
 
 - [MIT OpenCourseWare, 6.685 Electric Machines, course notes](https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/course-notes/) · Chapter 6 · Last accessed: 2026-11-22
-- [MIT OpenCourseWare, 6.334 Power Electronics, lecture notes](https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/pages/lecture-notes/) · Chapter 8 · Last accessed: 2026-11-22
-- [Åström and Murray, Feedback Systems](https://www.cds.caltech.edu/~murray/FBS/) · Thematic relevance to lesson: S2: PI control and saturation (overview/metadata page) · Last accessed: 2026-11-22
 
 ### [M10-L1 – Grid Structure and Equipment](30-M10-L01.md)
 
 - [KIT – Electrical Power Networks, lecture contents](https://www.ieh.kit.edu/2448_bee.php) · Thematic relevance to lesson: S2: Equipment and equivalent models · Last accessed: 2026-11-22
-- [IIT Kharagpur / NPTEL – Power System Analysis](https://onlinecourses-archive.nptel.ac.in/noc18_ee16/preview) · Power System Analysis (overview/index page); Thematic relevance to lesson: S2: Equipment and equivalent models · Last accessed: 2026-11-22
+- [IIT Kharagpur / NPTEL – Power System Analysis](https://onlinecourses-archive.nptel.ac.in/noc18_ee16/preview) · [M10-L01](30-M10-L01.md): Power System Analysis (overview/index page); Thematic relevance to lesson: S2: Equipment and equivalent models; [M10-L02](30-M10-L02.md): Power System Analysis (overview/index page); Thematic relevance to lesson: S3: Constructing the nodal admittance matrix; [M10-L03](30-M10-L03.md): Power System Analysis (overview/index page); Thematic relevance to lesson: S2: Voltage drop and power flow; [M10-L04](30-M10-L04.md): Thematic relevance to lesson: S2: Numerical example for a 20 kV network (overview/metadata page) · Last accessed: 2026-11-22
 
 ### [M10-L2 – Equivalent Parameters, Base Quantities and the Nodal Matrix](30-M10-L02.md)
 
-- [IIT Kharagpur / NPTEL – Power System Analysis](https://onlinecourses-archive.nptel.ac.in/noc18_ee16/preview) · Power System Analysis (overview/index page); Thematic relevance to lesson: S3: Constructing the nodal admittance matrix · Last accessed: 2026-11-22
-- [MATPOWER – Network Equations](https://matpower.app/manual/matpower/NetworkEquations.html) · Network Equations; Subject relevance: bus admittance matrix (S3: Constructing the nodal admittance matrix) · Last accessed: 2026-11-22
+- [MATPOWER – Network Equations](https://matpower.app/manual/matpower/NetworkEquations.html) · [M10-L02](30-M10-L02.md): Network Equations; Subject relevance: bus admittance matrix (S3: Constructing the nodal admittance matrix); [M10-L03](30-M10-L03.md): Network Equations; Subject relevance: network equations underlying power flow (S2: Voltage drop and power flow) · Last accessed: 2026-11-22
 
 ### [M10-L3 – Steady-State Power Flow](30-M10-L03.md)
 
 - [MATPOWER – AC Power Flow](https://matpower.app/manual/matpower/ACPowerFlow.html) · AC Power Flow; Subject relevance: bus types in power flow (S1: Node types and sign conventions) · Last accessed: 2026-11-22
-- [MATPOWER – Network Equations](https://matpower.app/manual/matpower/NetworkEquations.html) · Network Equations; Subject relevance: network equations underlying power flow (S2: Voltage drop and power flow) · Last accessed: 2026-11-22
-- [IIT Kharagpur / NPTEL – Power System Analysis](https://onlinecourses-archive.nptel.ac.in/noc18_ee16/preview) · Power System Analysis (overview/index page); Thematic relevance to lesson: S2: Voltage drop and power flow · Last accessed: 2026-11-22
 
 ### [M10-L4 – Grid Faults and Protection Principles](30-M10-L04.md)
 
 - [KIT – Electrical Power Networks, lecture contents](https://www.ieh.kit.edu/2448_bee.php) · Thematic relevance to lesson: S1: Normal and fault operation · Last accessed: 2026-11-22
-- [IIT Kharagpur / NPTEL – Power System Analysis](https://onlinecourses-archive.nptel.ac.in/noc18_ee16/preview) · Thematic relevance to lesson: S2: Numerical example for a 20 kV network (overview/metadata page) · Last accessed: 2026-11-22
 - [IIT Bombay / NPTEL – Power System Protection, modules 1 and 4–10](https://nptel.ac.in/courses/108101039) · Power System Protection, modules 1 and 4–10 (overview/index page); Thematic relevance to lesson: S3: Fault detection and selective disconnection · Last accessed: 2026-11-22
 
 ### [M10-L5 – Network Planning Using a Model Example](30-M10-L05.md)
@@ -411,12 +388,11 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 - [U.S. DOE – Concentrating Solar-Thermal Power: Power Cycles](https://www.energy.gov/cmei/systems/concentrating-solar-thermal-power-csp-power-cycles) · Concentrating Solar-Thermal Power: Power Cycles; Lesson relevance: thermal power cycles (S2: Thermal Power Plants) · Last accessed: 2026-11-22
 - [U.S. DOE – Small Wind Guidebook](https://www.energy.gov/cmei/systems/windexchange/small-wind-guidebook) · Small Wind Guidebook; Lesson relevance: wind energy (S3: Wind, Hydropower and Photovoltaics) · Last accessed: 2026-11-22
-- [U.S. DOE – Solar Photovoltaic Technology Basics](https://www.energy.gov/cmei/systems/solar-photovoltaic-technology-basics) · Solar Photovoltaic Technology Basics; Lesson relevance: photovoltaics (S3: Wind, Hydropower and Photovoltaics) · Last accessed: 2026-11-22
+- [U.S. DOE – Solar Photovoltaic Technology Basics](https://www.energy.gov/cmei/systems/solar-photovoltaic-technology-basics) · [M11-L01](30-M11-L01.md): Solar Photovoltaic Technology Basics; Lesson relevance: photovoltaics (S3: Wind, Hydropower and Photovoltaics); [M11-L02](30-M11-L02.md): Solar Photovoltaic Technology Basics; Lesson relevance: photovoltaic conversion (S1: Photoelectric Conversion) · Last accessed: 2026-11-22
 
 ### [M11-L2 – Photovoltaics and Power Characteristics](30-M11-L02.md)
 
-- [U.S. DOE – Solar Photovoltaic Technology Basics](https://www.energy.gov/cmei/systems/solar-photovoltaic-technology-basics) · Solar Photovoltaic Technology Basics; Lesson relevance: photovoltaic conversion (S1: Photoelectric Conversion) · Last accessed: 2026-11-22
-- [Sandia PVPMC – PVWatts](https://pvpmc.sandia.gov/modeling-guide/2-dc-module-iv/point-value-models/pvwatts/) · PVWatts; Lesson relevance: PV power model (S3: From Irradiance and Temperature to AC Power) · Last accessed: 2026-11-22
+- [Sandia PVPMC – PVWatts](https://pvpmc.sandia.gov/modeling-guide/2-dc-module-iv/point-value-models/pvwatts/) · [M11-L02](30-M11-L02.md): PVWatts; Lesson relevance: PV power model (S3: From Irradiance and Temperature to AC Power); [M11-L05](30-M11-L05.md): PVWatts; Lesson relevance: PV power model in simulation (S2: Reproducible simulation) · Last accessed: 2026-11-22
 - [Sandia PVPMC – Array Utilization / MPPT](https://pvpmc.sandia.gov/modeling-guide/3-dc-array-iv/array-utilization/) · Array Utilization / MPPT; Lesson relevance: maximum power point (S2: Characteristic Curve and Maximum Power Point) · Last accessed: 2026-11-22
 
 ### [M11-L3 – Comparison of Storage Technologies](30-M11-L03.md)
@@ -427,14 +403,12 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 ### [M11-L4 – Storage Models and State of Charge](30-M11-L04.md)
 
-- [PyPSA – Storage: Energy balance and storage bounds](https://docs.pypsa.org/latest/user-guide/optimization/storage/) · Storage: Energy balance and storage bounds; Reference listed for the lesson “Storage Models and State of Charge” · Last accessed: 2026-11-22
+- [PyPSA – Storage: Energy balance and storage bounds](https://docs.pypsa.org/latest/user-guide/optimization/storage/) · [M11-L04](30-M11-L04.md): Storage: Energy balance and storage bounds; Reference listed for the lesson “Storage Models and State of Charge”; [M11-L05](30-M11-L05.md): Storage: Energy balance and storage bounds; Reference listed for the lesson “Case Study: Electricity Supply with Storage” · Last accessed: 2026-11-22
 - [U.S. EIA – Utility-scale batteries and pumped storage (historical operating data for 2019)](https://www.eia.gov/todayinEnergy/detail.php?id=46756) · Utility-scale batteries and pumped storage (historical operating data for 2019); Lesson relevance: historical operating context for storage (S4: Operating strategy and model limitations) · Last accessed: 2026-11-22
 
 ### [M11-L5 – Case Study: Electricity Supply with Storage](30-M11-L05.md)
 
 - [U.S. DOE – Solar Photovoltaic System Design Basics](https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics) · Solar Photovoltaic System Design Basics; Lesson relevance: system design as modelling context (S1: Modelling question and boundary conditions) · Last accessed: 2026-11-22
-- [PyPSA – Storage: Energy balance and storage bounds](https://docs.pypsa.org/latest/user-guide/optimization/storage/) · Storage: Energy balance and storage bounds; Reference listed for the lesson “Case Study: Electricity Supply with Storage” · Last accessed: 2026-11-22
-- [Sandia PVPMC – PVWatts](https://pvpmc.sandia.gov/modeling-guide/2-dc-module-iv/point-value-models/pvwatts/) · PVWatts; Lesson relevance: PV power model in simulation (S2: Reproducible simulation) · Last accessed: 2026-11-22
 
 ### [M12-L1 – Model Boundaries, Quantities and Physical Domains](30-M12-L01.md)
 
@@ -515,62 +489,50 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 ### [M15-L1 – Microcontrollers, Memory and Peripherals](30-M15-L01.md)
 
-- [ETH Zurich – Computers and Networks](https://ethz.ch/content/dam/ethz/special-interest/itet/department/Studies/Master/MSc_Computers_and_Networks.pdf) · pp. 1–2: embedded systems, hardware-software co-design and Embedded Control Systems; curriculum reference, not a semester-specific record · Last accessed: 2026-11-25
+- [ETH Zurich – Computers and Networks](https://ethz.ch/content/dam/ethz/special-interest/itet/department/Studies/Master/MSc_Computers_and_Networks.pdf) · pp. 1–2: embedded systems, hardware-software co-design and Embedded Control Systems; curriculum reference, not a semester-specific record; Used in: [M15-L01](30-M15-L01.md), [M15-L04](30-M15-L04.md), [M15-L05](30-M15-L05.md) · Last accessed: 2026-11-25
 - [Arm CMSIS-Core – Device Header File and peripheral access](https://arm-software.github.io/CMSIS_6/v6.3.0/Core/device_h_pg.html) · Device Header File and peripheral access; Subject relevance: register and peripheral access (S2: Address Space and Register Access) · Last accessed: 2026-11-22
 - [Arm CMSIS-Core – Device Header File (main)](https://arm-software.github.io/CMSIS_6/main/Core/device_h_pg.html) · Register layout, base address and access definitions; rolling documentation, not retrieval evidence for v6.3.0 · Last accessed: 2026-11-25
-- [University of Texas at Austin – Embedded and Real-Time Operating Systems, lecture overview](https://users.ece.utexas.edu/~valvano/EE445M/lectures.html) · Embedded and Real-Time Operating Systems, lecture overview (overview/index page); Thematic relevance to lesson: S1: From a Program to an Embedded System · Last accessed: 2026-11-22
+- [University of Texas at Austin – Embedded and Real-Time Operating Systems, lecture overview](https://users.ece.utexas.edu/~valvano/EE445M/lectures.html) · [M15-L01](30-M15-L01.md): Embedded and Real-Time Operating Systems, lecture overview (overview/index page); Thematic relevance to lesson: S1: From a Program to an Embedded System; [M15-L02](30-M15-L02.md): Embedded and Real-Time Operating Systems, lecture overview (overview/index page); Thematic relevance to lesson: S2: Sequence and Timing Terms; [M15-L04](30-M15-L04.md): Embedded and Real-Time Operating Systems, lecture overview (overview/index page); Thematic relevance to lesson: S1: Firmware as Coordination of Independent Tasks; [M15-L05](30-M15-L05.md): Embedded and Real-Time Operating Systems, lecture overview (overview/index page); Thematic relevance to lesson: S1: Task and Criteria · Last accessed: 2026-11-22
 
 ### [M15-L2 – Clocks, Timers and Interrupts](30-M15-L02.md)
 
-- [University of Texas at Austin – Embedded and Real-Time Operating Systems, lecture overview](https://users.ece.utexas.edu/~valvano/EE445M/lectures.html) · Embedded and Real-Time Operating Systems, lecture overview (overview/index page); Thematic relevance to lesson: S2: Sequence and Timing Terms · Last accessed: 2026-11-22
 - [Arm CMSIS-Core – Interrupts and Exceptions (NVIC)](https://arm-software.github.io/CMSIS_6/main/Core/group__NVIC__gr.html) · Interrupts and Exceptions (NVIC); Subject relevance: interrupts and exception handling (S2: Sequence and Timing Terms) · Last accessed: 2026-11-22
 
 ### [M15-L3 – Serial Interfaces and Sensor Interfacing](30-M15-L03.md)
 
-- [NXP – UM10204, I²C-bus specification, Rev. 7.0, §§ 3.1, 6, 7.2](https://www.nxp.com/docs/en/user-guide/UM10204.pdf) · §§ 3.1, 6, 7.2; Reference listed for the lesson “Serial Interfaces and Sensor Interfacing” · Last accessed: 2026-11-22
+- [NXP – UM10204, I²C-bus specification, Rev. 7.0, §§ 3.1, 6, 7.2](https://www.nxp.com/docs/en/user-guide/UM10204.pdf) · [M15-L03](30-M15-L03.md): §§ 3.1, 6, 7.2; Reference listed for the lesson “Serial Interfaces and Sensor Interfacing”; [M15-L05](30-M15-L05.md): §§ 3.1, 6, 7.2; Reference listed for the lesson “Sensor Node Case Study” · Last accessed: 2026-11-22
 - [Microchip – SPI Timing, CPOL and CPHA](https://onlinedocs.microchip.com/oxy/GUID-6F1B86DC-C230-43D1-A405-0CC2E7EDF7EE-en-US-2/GUID-EAC2D943-F395-4D47-98C8-4EEBC798BFA2.html) · SPI Timing, CPOL and CPHA; Subject relevance: SPI timing (S4: UART Throughput and Comparison with SPI) · Last accessed: 2026-11-22
-- [Microchip – USART Overview, asynchronous operation and 8N1](https://onlinedocs.microchip.com/oxy/GUID-D5344754-46CE-40D6-918B-245670AF7E39-en-US-6/GUID-0DB53D39-B94A-4512-95BD-D6BA10D41F83.html) · USART Overview, asynchronous operation and 8N1; Subject relevance: asynchronous serial transmission (S4: UART Throughput and Comparison with SPI) · Last accessed: 2026-11-22
+- [Microchip – USART Overview, asynchronous operation and 8N1](https://onlinedocs.microchip.com/oxy/GUID-D5344754-46CE-40D6-918B-245670AF7E39-en-US-6/GUID-0DB53D39-B94A-4512-95BD-D6BA10D41F83.html) · [M15-L03](30-M15-L03.md): USART Overview, asynchronous operation and 8N1; Subject relevance: asynchronous serial transmission (S4: UART Throughput and Comparison with SPI); [M15-L05](30-M15-L05.md): Thematic relevance to lesson: S1: Task and Criteria · Last accessed: 2026-11-22
 
 ### [M15-L4 – Embedded Software as a State Machine](30-M15-L04.md)
 
-- [University of Texas at Austin – Embedded and Real-Time Operating Systems, lecture overview](https://users.ece.utexas.edu/~valvano/EE445M/lectures.html) · Embedded and Real-Time Operating Systems, lecture overview (overview/index page); Thematic relevance to lesson: S1: Firmware as Coordination of Independent Tasks · Last accessed: 2026-11-22
-- [ETH Zurich – Computers and Networks](https://ethz.ch/content/dam/ethz/special-interest/itet/department/Studies/Master/MSc_Computers_and_Networks.pdf) · pp. 1–2: embedded systems, hardware-software co-design and Embedded Control Systems; curriculum reference, not a semester-specific record · Last accessed: 2026-11-25
 
 ### [M15-L5 – Sensor Node Case Study](30-M15-L05.md)
 
-- [University of Texas at Austin – Embedded and Real-Time Operating Systems, lecture overview](https://users.ece.utexas.edu/~valvano/EE445M/lectures.html) · Embedded and Real-Time Operating Systems, lecture overview (overview/index page); Thematic relevance to lesson: S1: Task and Criteria · Last accessed: 2026-11-22
-- [ETH Zurich – Computers and Networks](https://ethz.ch/content/dam/ethz/special-interest/itet/department/Studies/Master/MSc_Computers_and_Networks.pdf) · pp. 1–2: embedded systems, hardware-software co-design and Embedded Control Systems; curriculum reference, not a semester-specific record · Last accessed: 2026-11-25
-- [NXP – UM10204, I²C-bus specification, Rev. 7.0, §§ 3.1, 6, 7.2](https://www.nxp.com/docs/en/user-guide/UM10204.pdf) · §§ 3.1, 6, 7.2; Reference listed for the lesson “Sensor Node Case Study” · Last accessed: 2026-11-22
-- [Microchip – USART Overview, asynchronous operation and 8N1](https://onlinedocs.microchip.com/oxy/GUID-D5344754-46CE-40D6-918B-245670AF7E39-en-US-6/GUID-0DB53D39-B94A-4512-95BD-D6BA10D41F83.html) · Thematic relevance to lesson: S1: Task and Criteria · Last accessed: 2026-11-22
 
 ### [M16-L1 – Transduction Principles and Sensor Models](30-M16-L01.md)
 
-- [TU Delft OpenCourseWare – Measurement Science: Sensors](https://ocw.tudelft.nl/course-lectures/sensors/) · Measurement Science: Sensors; Reference listed for the lesson “Transduction Principles and Sensor Models” · Last accessed: 2026-11-22
-- [NI – Measuring Strain with Strain Gages](https://www.ni.com/en/shop/data-acquisition/sensor-fundamentals/measuring-strain-with-strain-gages.html) · Measuring Strain with Strain Gages; Lesson relevance: strain gauges as transducers (S2: Three Transduction Principles) · Last accessed: 2026-11-22
+- [TU Delft OpenCourseWare – Measurement Science: Sensors](https://ocw.tudelft.nl/course-lectures/sensors/) · [M16-L01](30-M16-L01.md): Measurement Science: Sensors; Reference listed for the lesson “Transduction Principles and Sensor Models”; [M16-L03](30-M16-L03.md): Measurement Science: Sensors; Reference listed for the lesson “Sampling, Quantisation and Converter Errors” · Last accessed: 2026-11-22
+- [NI – Measuring Strain with Strain Gages](https://www.ni.com/en/shop/data-acquisition/sensor-fundamentals/measuring-strain-with-strain-gages.html) · [M16-L01](30-M16-L01.md): Measuring Strain with Strain Gages; Lesson relevance: strain gauges as transducers (S2: Three Transduction Principles); [M16-L02](30-M16-L02.md): Measuring Strain with Strain Gages; Lesson relevance: strain gauge bridge (S1: Differential Measurement with the Wheatstone Bridge) · Last accessed: 2026-11-22
 
 ### [M16-L2 – Bridge Circuit, Amplification and Interference](30-M16-L02.md)
 
-- [NI – Measuring Strain with Strain Gages](https://www.ni.com/en/shop/data-acquisition/sensor-fundamentals/measuring-strain-with-strain-gages.html) · Measuring Strain with Strain Gages; Lesson relevance: strain gauge bridge (S1: Differential Measurement with the Wheatstone Bridge) · Last accessed: 2026-11-22
 - [Analog Devices – How to Stay Out of Deep Water when Designing with Bridge Sensors](https://www.analog.com/en/resources/analog-dialogue/articles/how-to-stay-out-of-deep-water.html) · How to Stay Out of Deep Water when Designing with Bridge Sensors; Lesson relevance: bridge sensors (S1: Differential Measurement with the Wheatstone Bridge) · Last accessed: 2026-11-22
 
 ### [M16-L3 – Sampling, Quantisation and Converter Errors](30-M16-L03.md)
 
-- [Analog Devices / Walt Kester – MT-001: Quantization Noise and SNR (Rev. A, 2008)](https://www.analog.com/media/en/training-seminars/tutorials/MT-001.pdf) · Quantization noise, ideal ADC and theoretical SNR (Eqs. 3–9); context for noise budget · Last accessed: 2026-11-25
-- [Analog Devices / Walt Kester – MT-002: Nyquist Criterion (Rev. A, 2008)](https://www.analog.com/media/en/training-seminars/tutorials/MT-002.pdf) · Nyquist criterion and analog anti-aliasing; context for sampling and filtering · Last accessed: 2026-11-25
-- [TU Delft OpenCourseWare – Measurement Science: Sensors](https://ocw.tudelft.nl/course-lectures/sensors/) · Measurement Science: Sensors; Reference listed for the lesson “Sampling, Quantisation and Converter Errors” · Last accessed: 2026-11-22
+- [Analog Devices / Walt Kester – MT-001: Quantization Noise and SNR (Rev. A, 2008)](https://www.analog.com/media/en/training-seminars/tutorials/MT-001.pdf) · Quantization noise, ideal ADC and theoretical SNR (Eqs. 3–9); context for noise budget; Used in: [M16-L03](30-M16-L03.md), [M16-L04](30-M16-L04.md) · Last accessed: 2026-11-25
+- [Analog Devices / Walt Kester – MT-002: Nyquist Criterion (Rev. A, 2008)](https://www.analog.com/media/en/training-seminars/tutorials/MT-002.pdf) · Nyquist criterion and analog anti-aliasing; context for sampling and filtering; Used in: [M16-L03](30-M16-L03.md), [M16-L04](30-M16-L04.md) · Last accessed: 2026-11-25
 
 ### [M16-L4 – Filtering and Estimation with Noisy Data](30-M16-L04.md)
 
-- [Steven W. Smith – The Scientist and Engineer’s Guide to DSP, Chapter 15](https://www.dspguide.com/ch15.htm) · Chapter 15; Reference listed for the lesson “Filtering and Estimation with Noisy Data” · Last accessed: 2026-11-22
-- [Analog Devices / Walt Kester – MT-001: Quantization Noise and SNR (Rev. A, 2008)](https://www.analog.com/media/en/training-seminars/tutorials/MT-001.pdf) · Quantization noise, ideal ADC and theoretical SNR (Eqs. 3–9); context for noise budget · Last accessed: 2026-11-25
-- [Analog Devices / Walt Kester – MT-002: Nyquist Criterion (Rev. A, 2008)](https://www.analog.com/media/en/training-seminars/tutorials/MT-002.pdf) · Nyquist criterion and analog anti-aliasing; context for sampling and filtering · Last accessed: 2026-11-25
+- [Steven W. Smith – The Scientist and Engineer’s Guide to DSP, Chapter 15](https://www.dspguide.com/ch15.htm) · [M16-L04](30-M16-L04.md): Chapter 15; Reference listed for the lesson “Filtering and Estimation with Noisy Data”; [M16-L05](30-M16-L05.md): Chapter 15; Reference listed for the lesson “Case Study: Calibration and Quality Verification” · Last accessed: 2026-11-22
 
 ### [M16-L5 – Case Study: Calibration and Quality Verification](30-M16-L05.md)
 
 - [NIST/SEMATECH – Data analysis and model validation](https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc365.htm) · Data analysis and model validation; Subject relevance: model validation in quality assessment (S3: Static Quality Verification and Drift) · Last accessed: 2026-11-22
 - [NIST/SEMATECH – Calibration of future measurements](https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc366.htm) · Calibration of future measurements; Subject relevance: calibration and inverse characteristic (S2: Estimation and Inverse Characteristic) · Last accessed: 2026-11-22
 - [NIST/SEMATECH – Uncertainty for linear calibration using check standards](https://itl.nist.gov/div898/handbook/mpc/section3/mpc3672.htm) · Uncertainty for linear calibration using check standards; Subject relevance: uncertainty in linear calibration (S3: Static Quality Verification and Drift) · Last accessed: 2026-11-22
-- [Steven W. Smith – The Scientist and Engineer’s Guide to DSP, Chapter 15](https://www.dspguide.com/ch15.htm) · Chapter 15; Reference listed for the lesson “Case Study: Calibration and Quality Verification” · Last accessed: 2026-11-22
 
 ### [M17-L1 – Baseband, Carriers and Modulation Models](30-M17-L01.md)
 
@@ -585,126 +547,96 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 ### [M17-L3 – Pulse Shaping and Intersymbol Interference](30-M17-L03.md)
 
 - [MIT OpenCourseWare – Principles of Digital Communications I, topics 11–19 and 20–23](https://ocw.mit.edu/courses/6-450-principles-of-digital-communications-i-fall-2006/pages/syllabus/) · Principles of Digital Communications I, topics 11–19 and 20–23; Thematic relevance to lesson: S2: Raised Cosine · Last accessed: 2026-11-22
-- [University of Texas at Austin – EE 445S, Lab 5: Digital Data Transmission by Baseband PAM](https://users.ece.utexas.edu/~bevans/courses/realtime/lectures/laboratory/c6748winDSK/lab5/index.html) · Lab 5: Digital Data Transmission by Baseband PAM; Reference listed for the lesson “Pulse Shaping and Intersymbol Interference” · Last accessed: 2026-11-22
+- [University of Texas at Austin – EE 445S, Lab 5: Digital Data Transmission by Baseband PAM](https://users.ece.utexas.edu/~bevans/courses/realtime/lectures/laboratory/c6748winDSK/lab5/index.html) · [M17-L03](30-M17-L03.md): Lab 5: Digital Data Transmission by Baseband PAM; Reference listed for the lesson “Pulse Shaping and Intersymbol Interference”; [M17-L04](30-M17-L04.md): Lab 5: Digital Data Transmission by Baseband PAM; Reference listed for the lesson “Synchronisation, Multipath Channels and Equalisation”; [M17-L05](30-M17-L05.md): Lab 5: Digital Data Transmission by Baseband PAM; Reference listed for the lesson “Comparing Transmission Systems” · Last accessed: 2026-11-22
 
 ### [M17-L4 – Synchronisation, Multipath Channels and Equalisation](30-M17-L04.md)
 
 - [MIT OpenCourseWare – Principles of Digital Communication I, Lecture Notes](https://ocw.mit.edu/courses/6-450-principles-of-digital-communication-i-fall-2009/pages/lecture-notes/) · Principles of Digital Communication I, Lecture Notes (overview/index page); Thematic relevance to lesson: S3: Zero Forcing and Noise Enhancement · Last accessed: 2026-11-22
-- [University of Texas at Austin – EE 445S, Lab 5: Digital Data Transmission by Baseband PAM](https://users.ece.utexas.edu/~bevans/courses/realtime/lectures/laboratory/c6748winDSK/lab5/index.html) · Lab 5: Digital Data Transmission by Baseband PAM; Reference listed for the lesson “Synchronisation, Multipath Channels and Equalisation” · Last accessed: 2026-11-22
 
 ### [M17-L5 – Comparing Transmission Systems](30-M17-L05.md)
 
 - [MIT OpenCourseWare – Principles of Digital Communications I, Topics 11–19 and 20–23](https://ocw.mit.edu/courses/6-450-principles-of-digital-communications-i-fall-2006/pages/syllabus/) · Principles of Digital Communications I, Topics 11–19 and 20–23; Thematic relevance to lesson: S1: Requirements for a Modelled Data Link · Last accessed: 2026-11-22
 - [MIT OpenCourseWare – Principles of Digital Communication I, Lecture Notes](https://ocw.mit.edu/courses/6-450-principles-of-digital-communication-i-fall-2009/pages/lecture-notes/) · Principles of Digital Communication I, Lecture Notes (overview/index page); Thematic relevance to lesson: S1: Requirements for a Modelled Data Link · Last accessed: 2026-11-22
-- [University of Texas at Austin – EE 445S, Lab 5: Digital Data Transmission by Baseband PAM](https://users.ece.utexas.edu/~bevans/courses/realtime/lectures/laboratory/c6748winDSK/lab5/index.html) · Lab 5: Digital Data Transmission by Baseband PAM; Reference listed for the lesson “Comparing Transmission Systems” · Last accessed: 2026-11-22
 
 ### [M18-L1 – Radiation, Near Field and Far Field](30-M18-L01.md)
 
-- [David H. Staelin – Electromagnetics and Applications, Chapter 10: Antennas and Radiation (MIT OpenCourseWare)](https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/1b0b8fccbc37c9089f313dc459bf0b14_MIT6_013S09_chap10.pdf) · Secs. 10.2.1–10.2.2: dipole radiation, near and far fields · Last accessed: 2026-11-25
-- [Steven W. Ellingson – Electromagnetics Vol. 2 (2020, Virginia Tech Publishing)](https://publishing.vt.edu/books/70/files/86a4cf25-3740-4635-9c97-e007325804f7.pdf) · Secs. 9.4–9.5: dipole radiation field · Last accessed: 2026-11-25
+- [David H. Staelin – Electromagnetics and Applications, Chapter 10: Antennas and Radiation (MIT OpenCourseWare)](https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/1b0b8fccbc37c9089f313dc459bf0b14_MIT6_013S09_chap10.pdf) · [M18-L01](30-M18-L01.md): Secs. 10.2.1–10.2.2: dipole radiation, near and far fields; [M18-L02](30-M18-L02.md): Sec. 10.3: directivity, gain and effective area; [M18-L03](30-M18-L03.md): Secs. 10.2.3 and 10.4: dipole and antenna array; [M18-L04](30-M18-L04.md): Secs. 10.3.4–10.3.5: matching and free-space link; [M18-L05](30-M18-L05.md): Sec. 10.3.5: radio-link model and far-field limit · Last accessed: 2026-11-25
+- [Steven W. Ellingson – Electromagnetics Vol. 2 (2020, Virginia Tech Publishing)](https://publishing.vt.edu/books/70/files/86a4cf25-3740-4635-9c97-e007325804f7.pdf) · [M18-L01](30-M18-L01.md): Secs. 9.4–9.5: dipole radiation field; [M18-L02](30-M18-L02.md): Secs. 10.7–10.8: directivity, gain and radiation pattern; [M18-L05](30-M18-L05.md): Sec. 10.14: Friis equation, free-space path loss and model assumptions · Last accessed: 2026-11-25
 
 ### [M18-L2 – Antenna Parameters and Radiation Patterns](30-M18-L02.md)
 
-- [David H. Staelin – Electromagnetics and Applications, Chapter 10: Antennas and Radiation (MIT OpenCourseWare)](https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/1b0b8fccbc37c9089f313dc459bf0b14_MIT6_013S09_chap10.pdf) · Sec. 10.3: directivity, gain and effective area · Last accessed: 2026-11-25
-- [Steven W. Ellingson – Electromagnetics Vol. 2 (2020, Virginia Tech Publishing)](https://publishing.vt.edu/books/70/files/86a4cf25-3740-4635-9c97-e007325804f7.pdf) · Secs. 10.7–10.8: directivity, gain and radiation pattern · Last accessed: 2026-11-25
 
 ### [M18-L3 – Dipoles, Apertures and Arrays](30-M18-L03.md)
 
-- [David H. Staelin – Electromagnetics and Applications, Chapter 10: Antennas and Radiation (MIT OpenCourseWare)](https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/1b0b8fccbc37c9089f313dc459bf0b14_MIT6_013S09_chap10.pdf) · Secs. 10.2.3 and 10.4: dipole and antenna array · Last accessed: 2026-11-25
 - [MIT OpenCourseWare – 6.013 Electromagnetics and Applications, Lecture 20: Aperture Antennas (Spring 2009)](https://www.ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/MIT6_013S09_lec20.pdf) · L20-1 to L20-4: aperture radiation, Fraunhofer approximation and radiation pattern · Last accessed: 2026-11-25
 
 ### [M18-L4 – Matching and Propagation](30-M18-L04.md)
 
-- [David H. Staelin – Electromagnetics and Applications, Chapter 10: Antennas and Radiation (MIT OpenCourseWare)](https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/1b0b8fccbc37c9089f313dc459bf0b14_MIT6_013S09_chap10.pdf) · Secs. 10.3.4–10.3.5: matching and free-space link · Last accessed: 2026-11-25
-- [ITU-R P.525-5 – Calculation of free-space attenuation (11/2024)](https://www.itu.int/rec/R-REC-P.525-5-202411-I/en) · Thematic relevance to lesson: S3: Friis Equation (overview/metadata page) · Last accessed: 2026-11-22
+- [ITU-R P.525-5 – Calculation of free-space attenuation (11/2024)](https://www.itu.int/rec/R-REC-P.525-5-202411-I/en) · [M18-L04](30-M18-L04.md): Thematic relevance to lesson: S3: Friis Equation (overview/metadata page); [M18-L05](30-M18-L05.md): Thematic relevance to lesson: S1: Problem Statement and Reference Quantities (overview/metadata page) · Last accessed: 2026-11-22
 
 ### [M18-L5 – Model Case of a Terrestrial Radio Link](30-M18-L05.md)
 
-- [David H. Staelin – Electromagnetics and Applications, Chapter 10: Antennas and Radiation (MIT OpenCourseWare)](https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/1b0b8fccbc37c9089f313dc459bf0b14_MIT6_013S09_chap10.pdf) · Sec. 10.3.5: radio-link model and far-field limit · Last accessed: 2026-11-25
-- [Steven W. Ellingson – Electromagnetics Vol. 2 (2020, Virginia Tech Publishing)](https://publishing.vt.edu/books/70/files/86a4cf25-3740-4635-9c97-e007325804f7.pdf) · Sec. 10.14: Friis equation, free-space path loss and model assumptions · Last accessed: 2026-11-25
-- [ITU-R P.525-5 – Calculation of free-space attenuation (11/2024)](https://www.itu.int/rec/R-REC-P.525-5-202411-I/en) · Thematic relevance to lesson: S1: Problem Statement and Reference Quantities (overview/metadata page) · Last accessed: 2026-11-22
 
 ### [M19-L1 – Light as an Electromagnetic Wave](30-M19-L01.md)
 
-- [MIT OpenCourseWare – Optics (2.71), Lecture Slides](https://ocw.mit.edu/courses/2-71-optics-spring-2009/pages/lecture-slides/) · Optics (2.71), Lecture Slides; Thematic relevance to lesson: S2: Polarisation and Interference · Last accessed: 2026-11-22
-- [MIT OpenCourseWare – Fundamentals of Photonics: Quantum Electronics, Lecture Notes](https://ocw.mit.edu/courses/6-974-fundamentals-of-photonics-quantum-electronics-spring-2006/pages/lecture-notes/) · Thematic relevance to lesson: S1: From Electromagnetic Fields to Optics (overview/metadata page) · Last accessed: 2026-11-25
+- [MIT OpenCourseWare – Optics (2.71), Lecture Slides](https://ocw.mit.edu/courses/2-71-optics-spring-2009/pages/lecture-slides/) · [M19-L01](30-M19-L01.md): Optics (2.71), Lecture Slides; Thematic relevance to lesson: S2: Polarisation and Interference; [M19-L02](30-M19-L02.md): Optics (2.71), Lecture Slides; Thematic relevance to lesson: S1: Refraction and Reflection · Last accessed: 2026-11-22
+- [MIT OpenCourseWare – Fundamentals of Photonics: Quantum Electronics, Lecture Notes](https://ocw.mit.edu/courses/6-974-fundamentals-of-photonics-quantum-electronics-spring-2006/pages/lecture-notes/) · [M19-L01](30-M19-L01.md): Thematic relevance to lesson: S1: From Electromagnetic Fields to Optics (overview/metadata page); [M19-L02](30-M19-L02.md): Thematic relevance to lesson: S3: The Waveguide as a System of Modes (overview/metadata page); [M19-L03](30-M19-L03.md): Fundamentals of Photonics: Quantum Electronics, Lecture Notes (overview/index page); Thematic relevance to lesson: S2: LEDs and the Laser Principle; [M19-L04](30-M19-L04.md): Thematic relevance to lesson: S1: Information on an Optical Carrier (overview/metadata page) · Last accessed: 2026-11-25
 
 ### [M19-L2 – Optical Interfaces and Waveguides](30-M19-L02.md)
 
-- [MIT OpenCourseWare – Optics (2.71), Lecture Slides](https://ocw.mit.edu/courses/2-71-optics-spring-2009/pages/lecture-slides/) · Optics (2.71), Lecture Slides; Thematic relevance to lesson: S1: Refraction and Reflection · Last accessed: 2026-11-22
-- [MIT OpenCourseWare – Fundamentals of Photonics: Quantum Electronics, Lecture Notes](https://ocw.mit.edu/courses/6-974-fundamentals-of-photonics-quantum-electronics-spring-2006/pages/lecture-notes/) · Thematic relevance to lesson: S3: The Waveguide as a System of Modes (overview/metadata page) · Last accessed: 2026-11-25
-- [The Fiber Optic Association – Optical Fiber for Outside Plant Networks](https://www.thefoa.org/tech/ref/OSP/fiber.html) · Optical Fiber for Outside Plant Networks; Thematic relevance to lesson: S3: The Waveguide as a System of Modes · Last accessed: 2026-11-22
+- [The Fiber Optic Association – Optical Fiber for Outside Plant Networks](https://www.thefoa.org/tech/ref/OSP/fiber.html) · [M19-L02](30-M19-L02.md): Optical Fiber for Outside Plant Networks; Thematic relevance to lesson: S3: The Waveguide as a System of Modes; [M19-L04](30-M19-L04.md): Optical Fiber for Outside Plant Networks; Thematic relevance to lesson: S2: Attenuation as a Power Budget; [M19-L05](30-M19-L05.md): Optical Fiber for Outside Plant Networks; Thematic relevance to lesson: S2: Two Independent Design Criteria · Last accessed: 2026-11-22
 
 ### [M19-L3 – Light Sources and Optical Detectors](30-M19-L03.md)
 
-- [MIT OpenCourseWare – Fundamentals of Photonics: Quantum Electronics, Lecture Notes](https://ocw.mit.edu/courses/6-974-fundamentals-of-photonics-quantum-electronics-spring-2006/pages/lecture-notes/) · Fundamentals of Photonics: Quantum Electronics, Lecture Notes (overview/index page); Thematic relevance to lesson: S2: LEDs and the Laser Principle · Last accessed: 2026-11-25
 - [MIT OpenCourseWare – Modern Optics Project Laboratory](https://ocw.mit.edu/courses/6-161-modern-optics-project-laboratory-fall-2005/) · Thematic relevance to lesson: S2: LEDs and the Laser Principle (overview/metadata page) · Last accessed: 2026-11-22
-- [EPFL – Quantum Efficiency: Photodiodes and Their Responsivity](https://graphsearch.epfl.ch/en/lecture/0_pj0kawwg) · Quantum Efficiency: Photodiodes and Their Responsivity; Reference listed for the lesson “Light Sources and Optical Detectors” · Last accessed: 2026-11-22
+- [EPFL – Quantum Efficiency: Photodiodes and Their Responsivity](https://graphsearch.epfl.ch/en/lecture/0_pj0kawwg) · [M19-L03](30-M19-L03.md): Quantum Efficiency: Photodiodes and Their Responsivity; Reference listed for the lesson “Light Sources and Optical Detectors”; [M19-L05](30-M19-L05.md): Quantum Efficiency: Photodiodes and Their Responsivity; Reference listed for the lesson “Case Study: Fibre Link or Optical Sensor” · Last accessed: 2026-11-22
 
 ### [M19-L4 – Modulation, Fibre Attenuation and Dispersion](30-M19-L04.md)
 
-- [The Fiber Optic Association – Optical Fiber for Outside Plant Networks](https://www.thefoa.org/tech/ref/OSP/fiber.html) · Optical Fiber for Outside Plant Networks; Thematic relevance to lesson: S2: Attenuation as a Power Budget · Last accessed: 2026-11-22
-- [The Fiber Optic Association – Fiber Optic Data Links](https://www.thefoa.org/tech/ref/appln/datalink.html) · Fiber Optic Data Links; Thematic relevance to lesson: S1: Information on an Optical Carrier · Last accessed: 2026-11-22
-- [MIT OpenCourseWare – Fundamentals of Photonics: Quantum Electronics, Lecture Notes](https://ocw.mit.edu/courses/6-974-fundamentals-of-photonics-quantum-electronics-spring-2006/pages/lecture-notes/) · Thematic relevance to lesson: S1: Information on an Optical Carrier (overview/metadata page) · Last accessed: 2026-11-25
+- [The Fiber Optic Association – Fiber Optic Data Links](https://www.thefoa.org/tech/ref/appln/datalink.html) · [M19-L04](30-M19-L04.md): Fiber Optic Data Links; Thematic relevance to lesson: S1: Information on an Optical Carrier; [M19-L05](30-M19-L05.md): Fiber Optic Data Links; Thematic relevance to lesson: S2: Two Independent Design Criteria · Last accessed: 2026-11-22
 
 ### [M19-L5 – Case Study: Fibre Link or Optical Sensor](30-M19-L05.md)
 
-- [The Fiber Optic Association – Optical Fiber for Outside Plant Networks](https://www.thefoa.org/tech/ref/OSP/fiber.html) · Optical Fiber for Outside Plant Networks; Thematic relevance to lesson: S2: Two Independent Design Criteria · Last accessed: 2026-11-22
-- [The Fiber Optic Association – Fiber Optic Data Links](https://www.thefoa.org/tech/ref/appln/datalink.html) · Fiber Optic Data Links; Thematic relevance to lesson: S2: Two Independent Design Criteria · Last accessed: 2026-11-22
-- [EPFL – Quantum Efficiency: Photodiodes and Their Responsivity](https://graphsearch.epfl.ch/en/lecture/0_pj0kawwg) · Quantum Efficiency: Photodiodes and Their Responsivity; Reference listed for the lesson “Case Study: Fibre Link or Optical Sensor” · Last accessed: 2026-11-22
 
 ### [M20-L1 – From the Medical Question to the Measurand](30-M20-L01.md)
 
-- [Stony Brook University – BME 313: Bioinstrumentation](https://you.stonybrook.edu/milab/courses/bme-313-bioinstrumentation/) · Course description: measurement chain and medical device components; curricular orientation · Last accessed: 2026-11-25
-- [MIT OpenCourseWare – Biomedical Signal and Image Processing](https://ocw.mit.edu/courses/hst-582j-biomedical-signal-and-image-processing-spring-2007/) · Thematic relevance to lesson: S2: Measurement Chain and Identifiability (overview/metadata page) · Last accessed: 2026-11-22
-- [Park et al. (2022) – Photoplethysmogram Analysis and Applications: An Integrative Review](https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2021.808451/full) · Sections on applications and noise: PPG as a physiological measurement signal · Last accessed: 2026-11-25
+- [Stony Brook University – BME 313: Bioinstrumentation](https://you.stonybrook.edu/milab/courses/bme-313-bioinstrumentation/) · [M20-L01](30-M20-L01.md): Course description: measurement chain and medical device components; curricular orientation; [M20-L02](30-M20-L02.md): Topic list: biopotentials, electrodes and amplifiers; curricular orientation; [M20-L03](30-M20-L03.md): Topic list: sensor fundamentals; general curricular orientation, not detailed evidence of optical or mechanical methods; [M20-L04](30-M20-L04.md): Course description: signal conditioning, operational amplifiers and filters; curricular orientation · Last accessed: 2026-11-25
+- [MIT OpenCourseWare – Biomedical Signal and Image Processing](https://ocw.mit.edu/courses/hst-582j-biomedical-signal-and-image-processing-spring-2007/) · [M20-L01](30-M20-L01.md): Thematic relevance to lesson: S2: Measurement Chain and Identifiability (overview/metadata page); [M20-L02](30-M20-L02.md): Thematic relevance to lesson: S1: Bioelectrical Potentials (overview/metadata page); [M20-L04](30-M20-L04.md): Thematic relevance to lesson: S2: Filters and Temporal Resolution (overview/metadata page); [M20-L05](30-M20-L05.md): Thematic relevance to lesson: S2: Reproducible Evaluation (overview/metadata page) · Last accessed: 2026-11-22
+- [Park et al. (2022) – Photoplethysmogram Analysis and Applications: An Integrative Review](https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2021.808451/full) · [M20-L01](30-M20-L01.md): Sections on applications and noise: PPG as a physiological measurement signal; [M20-L03](30-M20-L03.md): Sections on noise and motion artifacts: limitations of optical PPG measurements · Last accessed: 2026-11-25
 
 ### [M20-L2 – Bioelectrical Signals and Electrode Models](30-M20-L02.md)
 
-- [Stony Brook University – BME 313: Bioinstrumentation](https://you.stonybrook.edu/milab/courses/bme-313-bioinstrumentation/) · Topic list: biopotentials, electrodes and amplifiers; curricular orientation · Last accessed: 2026-11-25
-- [MIT OpenCourseWare – Biomedical Signal and Image Processing](https://ocw.mit.edu/courses/hst-582j-biomedical-signal-and-image-processing-spring-2007/) · Thematic relevance to lesson: S1: Bioelectrical Potentials (overview/metadata page) · Last accessed: 2026-11-22
-- [PhysioNet – MIT-BIH Noise Stress Test Database v1.0.0](https://physionet.org/content/nstdb/1.0.0/) · Thematic relevance to lesson: S4: Worked Example and Artefacts · Last accessed: 2026-11-22
+- [PhysioNet – MIT-BIH Noise Stress Test Database v1.0.0](https://physionet.org/content/nstdb/1.0.0/) · [M20-L02](30-M20-L02.md): Thematic relevance to lesson: S4: Worked Example and Artefacts; [M20-L04](30-M20-L04.md): Thematic relevance to lesson: S3: Features, Quality Indicators and Evaluation; [M20-L05](30-M20-L05.md): Thematic relevance to lesson: S1: Experimental Setup and Reference · Last accessed: 2026-11-22
 
 ### [M20-L3 – Optical and Mechanical Measurement Principles](30-M20-L03.md)
 
-- [Park et al. (2022) – Photoplethysmogram Analysis and Applications: An Integrative Review](https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2021.808451/full) · Sections on noise and motion artifacts: limitations of optical PPG measurements · Last accessed: 2026-11-25
-- [Stony Brook University – BME 313: Bioinstrumentation](https://you.stonybrook.edu/milab/courses/bme-313-bioinstrumentation/) · Topic list: sensor fundamentals; general curricular orientation, not detailed evidence of optical or mechanical methods · Last accessed: 2026-11-25
 
 ### [M20-L4 – Measurement Amplification, Filtering and Feature Extraction](30-M20-L04.md)
 
-- [MIT OpenCourseWare – Biomedical Signal and Image Processing](https://ocw.mit.edu/courses/hst-582j-biomedical-signal-and-image-processing-spring-2007/) · Thematic relevance to lesson: S2: Filters and Temporal Resolution (overview/metadata page) · Last accessed: 2026-11-22
-- [PhysioNet – MIT-BIH Noise Stress Test Database v1.0.0](https://physionet.org/content/nstdb/1.0.0/) · Thematic relevance to lesson: S3: Features, Quality Indicators and Evaluation · Last accessed: 2026-11-22
-- [Stony Brook University – BME 313: Bioinstrumentation](https://you.stonybrook.edu/milab/courses/bme-313-bioinstrumentation/) · Course description: signal conditioning, operational amplifiers and filters; curricular orientation · Last accessed: 2026-11-25
 
 ### [M20-L5 – Case Study: Biosignal Measurement Chain](30-M20-L05.md)
 
-- [MIT OpenCourseWare – Biomedical Signal and Image Processing](https://ocw.mit.edu/courses/hst-582j-biomedical-signal-and-image-processing-spring-2007/) · Thematic relevance to lesson: S2: Reproducible Evaluation (overview/metadata page) · Last accessed: 2026-11-22
-- [PhysioNet – MIT-BIH Noise Stress Test Database v1.0.0](https://physionet.org/content/nstdb/1.0.0/) · Thematic relevance to lesson: S1: Experimental Setup and Reference · Last accessed: 2026-11-22
 
 ### [M21-L1 – From Experiment to State-Space Model: Differential Equations, Operating Point and Linearisation](30-M21-L01.md)
 
 - [Åström and Murray – Feedback Systems, 2nd edition, chapters 2, 5–12](https://fbswiki.org/wiki/index.php/Feedback_Systems%3A_An_Introduction_for_Scientists_and_Engineers) · chapters 2, 5–12; Reference listed for the lesson “From Experiment to State-Space Model: Differential Equations, Operating Point and Linearisation” · Last accessed: 2026-11-22
-- [MIT OpenCourseWare – 16.30 Feedback Control Systems](https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/) · 16.30 Feedback Control Systems (overview/index page); Thematic relevance to lesson: S3: State-Space Representation and Operating Point · Last accessed: 2026-11-22
+- [MIT OpenCourseWare – 16.30 Feedback Control Systems](https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/) · [M21-L01](30-M21-L01.md): 16.30 Feedback Control Systems (overview/index page); Thematic relevance to lesson: S3: State-Space Representation and Operating Point; [M21-L02](30-M21-L02.md): 16.30 Feedback Control Systems (overview/index page); Thematic relevance to lesson: S2: Laplace Transform and Transfer Function; [M21-L03](30-M21-L03.md): 16.30 Feedback Control Systems (overview/index page); Thematic relevance to lesson: S1: Control Loop and Error; [M21-L04](30-M21-L04.md): 16.30 Feedback Control Systems (overview/index page); Thematic relevance to lesson: S3: State Feedback; [M21-L05](30-M21-L05.md): Thematic relevance to lesson: S1: Assignment and Data Basis (overview/metadata page) · Last accessed: 2026-11-22
 
 ### [M21-L2 – System Response and Stability: Laplace Transform, Poles and Frequency Response](30-M21-L02.md)
 
 - [Åström and Murray – Feedback Systems, 2nd edition, chapters 2, 5–12](https://fbswiki.org/wiki/index.php/Feedback_Systems%3A_An_Introduction_for_Scientists_and_Engineers) · chapters 2, 5–12; Reference listed for the lesson “System Response and Stability: Laplace Transform, Poles and Frequency Response” · Last accessed: 2026-11-22
-- [MIT OpenCourseWare – 16.30 Feedback Control Systems](https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/) · 16.30 Feedback Control Systems (overview/index page); Thematic relevance to lesson: S2: Laplace Transform and Transfer Function · Last accessed: 2026-11-22
 
 ### [M21-L3 – Feedback and Controller Design: PID, Stability Margins and Tracking](30-M21-L03.md)
 
 - [Åström and Murray – Feedback Systems, 2nd edition, chapters 2, 5–12](https://fbswiki.org/wiki/index.php/Feedback_Systems%3A_An_Introduction_for_Scientists_and_Engineers) · chapters 2, 5–12; Reference listed for the lesson “Feedback and Controller Design: PID, Stability Margins and Tracking” · Last accessed: 2026-11-22
-- [MIT OpenCourseWare – 16.30 Feedback Control Systems](https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/) · 16.30 Feedback Control Systems (overview/index page); Thematic relevance to lesson: S1: Control Loop and Error · Last accessed: 2026-11-22
 
 ### [M21-L4 – Controllability and Observability: State Feedback and Observers](30-M21-L04.md)
 
 - [Åström and Murray – Feedback Systems, 2nd edition, Chapters 2, 5–12](https://fbswiki.org/wiki/index.php/Feedback_Systems%3A_An_Introduction_for_Scientists_and_Engineers) · Chapters 2, 5–12; Reference listed for the lesson “Controllability and Observability: State Feedback and Observers” · Last accessed: 2026-11-22
-- [MIT OpenCourseWare – 16.30 Feedback Control Systems](https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/) · 16.30 Feedback Control Systems (overview/index page); Thematic relevance to lesson: S3: State Feedback · Last accessed: 2026-11-22
 
 ### [M21-L5 – Practical Assignment: Simulating a Temperature Control Loop and Checking the Model against Reference Data](30-M21-L05.md)
 
 - [Åström and Murray – Feedback Systems, 2nd edition, Chapters 2, 5–12](https://fbswiki.org/wiki/index.php/Feedback_Systems%3A_An_Introduction_for_Scientists_and_Engineers) · Chapters 2, 5–12; Reference listed for the lesson “Practical Assignment: Simulating a Temperature Control Loop and Checking the Model against Reference Data” · Last accessed: 2026-11-22
-- [MIT OpenCourseWare – 16.30 Feedback Control Systems](https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/) · Thematic relevance to lesson: S1: Assignment and Data Basis (overview/metadata page) · Last accessed: 2026-11-22
 
 ### [M22-L1 – Three-Phase Calculations, Active and Reactive Power: Assessing Readiness with a Balanced Network](30-M22-L01.md)
 
@@ -740,71 +672,55 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 ### [M23-L3 – Synchronous Digital Design: Registers, Combinational Logic and State Machine](30-M23-L03.md)
 
 - [ETH Zurich – Electronics and Photonics, Foundation Core (Monowlith internal curriculum group G4)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Autumn 2026 course catalogue: Foundation Core Courses; curricular orientation, no equivalence assessment · Last accessed: 2026-11-25
-- [Icarus Verilog – Simulation Using Icarus Verilog](https://steveicarus.github.io/iverilog/usage/simulation.html) · Thematic relevance to lesson: S3: Example across clock edges · Last accessed: 2026-11-22
+- [Icarus Verilog – Simulation Using Icarus Verilog](https://steveicarus.github.io/iverilog/usage/simulation.html) · [M23-L03](30-M23-L03.md): Thematic relevance to lesson: S3: Example across clock edges; [M23-L04](30-M23-L04.md): Simulation Using Icarus Verilog; Subject relevance: HDL simulation and testbench (S4: Testbench and synthesis workflow); [M23-L05](30-M23-L05.md): Simulation Using Icarus Verilog; Subject relevance: simulation of the HDL testbench (S3: HDL testbench) · Last accessed: 2026-11-22
 
 ### [M23-L4 – HDL and FPGA Fundamentals: Description, Testbench, Synthesis and Clock Constraints](30-M23-L04.md)
 
-- [Icarus Verilog – Simulation Using Icarus Verilog](https://steveicarus.github.io/iverilog/usage/simulation.html) · Simulation Using Icarus Verilog; Subject relevance: HDL simulation and testbench (S4: Testbench and synthesis workflow) · Last accessed: 2026-11-22
-- [Icarus Verilog – Getting Started](https://steveicarus.github.io/iverilog/usage/getting_started.html) · Getting Started; Subject relevance: tooling for the HDL testbench (S4: Testbench and synthesis workflow) · Last accessed: 2026-11-22
+- [Icarus Verilog – Getting Started](https://steveicarus.github.io/iverilog/usage/getting_started.html) · [M23-L04](30-M23-L04.md): Getting Started; Subject relevance: tooling for the HDL testbench (S4: Testbench and synthesis workflow); [M23-L05](30-M23-L05.md): Getting Started; Subject relevance: simulation tool setup (S3: HDL testbench) · Last accessed: 2026-11-22
 
 ### [M23-L5 – Practical Assignment: Checking the Amplifier Characteristic and HDL Simulation of a Threshold Detector](30-M23-L05.md)
 
 - [MIT OpenCourseWare – 6.012 Microelectronic Devices and Circuits, Lecture Notes 17–23](https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/pages/lecture-notes/) · Lecture Notes 17–23; Reference listed for the lesson “Practical Assignment: Checking the Amplifier Characteristic and HDL Simulation of a Threshold Detector” · Last accessed: 2026-11-22
-- [Icarus Verilog – Simulation Using Icarus Verilog](https://steveicarus.github.io/iverilog/usage/simulation.html) · Simulation Using Icarus Verilog; Subject relevance: simulation of the HDL testbench (S3: HDL testbench) · Last accessed: 2026-11-22
-- [Icarus Verilog – Getting Started](https://steveicarus.github.io/iverilog/usage/getting_started.html) · Getting Started; Subject relevance: simulation tool setup (S3: HDL testbench) · Last accessed: 2026-11-22
 
 ### [M24-L1 – Microcontrollers and C: Registers, Bit Masks and Peripheral Interfaces](30-M24-L01.md)
 
-- [ETH Zurich – Embedded Systems, 227-0124-00L (Monowlith internal curriculum group G5)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?ansicht=KATALOGDATEN&lang=en&lerneinheitId=204662&semkez=2026W) · Autumn 2026 catalogue: course description and objectives; curricular orientation, no equivalence assessment · Last accessed: 2026-11-22
+- [ETH Zurich – Embedded Systems, 227-0124-00L (Monowlith internal curriculum group G5)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?ansicht=KATALOGDATEN&lang=en&lerneinheitId=204662&semkez=2026W) · Autumn 2026 catalogue: course description and objectives; curricular orientation, no equivalence assessment; Used in: [M24-L01](30-M24-L01.md), [M24-L02](30-M24-L02.md), [M24-L03](30-M24-L03.md), [M24-L04](30-M24-L04.md), [M24-L05](30-M24-L05.md) · Last accessed: 2026-11-22
 - [Arm CMSIS-Core – Register Mapping](https://arm-software.github.io/CMSIS_6/latest/Core/regMap_pg.html) · Register Mapping; Subject relevance: register mapping and peripherals (S2: Address space and peripherals) · Last accessed: 2026-11-22
-- [AVR-LibC – Atomic Blocks](https://avrdudes.github.io/avr-libc/avr-libc-user-manual/group__util__atomic.html) · Atomic Blocks; Thematic relevance to lesson: S4: C and safe access · Last accessed: 2026-11-22
+- [AVR-LibC – Atomic Blocks](https://avrdudes.github.io/avr-libc/avr-libc-user-manual/group__util__atomic.html) · [M24-L01](30-M24-L01.md): Atomic Blocks; Thematic relevance to lesson: S4: C and safe access; [M24-L03](30-M24-L03.md): Atomic Blocks; Thematic relevance to lesson: S4: Concurrency and boundary cases; [M24-L05](30-M24-L05.md): ATOMIC_BLOCK and AVR-specific interrupt masking; context for atomic data capture · Last accessed: 2026-11-22
 
 ### [M24-L2 – State Machines and Time-Triggered Processing](30-M24-L02.md)
 
-- [ETH Zurich – Embedded Systems, 227-0124-00L (Monowlith internal curriculum group G5)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?ansicht=KATALOGDATEN&lang=en&lerneinheitId=204662&semkez=2026W) · Autumn 2026 catalogue: course description and objectives; curricular orientation, no equivalence assessment · Last accessed: 2026-11-22
-- [Espressif – ESP-Techpedia: Task Control](https://docs.espressif.com/projects/esp-techpedia/en/latest/esp-friends/get-started/code-development/common-freertos-api/task-control.html) · vTaskDelayUntil(): periodic execution and drift; supplementary ESP32 documentation, relevance to S2: Periods and drift · Last accessed: 2026-11-25
+- [Espressif – ESP-Techpedia: Task Control](https://docs.espressif.com/projects/esp-techpedia/en/latest/esp-friends/get-started/code-development/common-freertos-api/task-control.html) · [M24-L02](30-M24-L02.md): vTaskDelayUntil(): periodic execution and drift; supplementary ESP32 documentation, relevance to S2: Periods and drift; [M24-L04](30-M24-L04.md): vTaskDelayUntil(): periodic execution and drift; supplementary ESP32 documentation, relevance to S1: Measurable timing quantities; [M24-L05](30-M24-L05.md): vTaskDelayUntil(): periodic execution and drift; supplementary ESP32 documentation, relevance to S1: Assignment and verifiable specification · Last accessed: 2026-11-25
 - [FreeRTOS Reference Manual V10.0.0](https://www.freertos.org/media/2018/FreeRTOS_Reference_Manual_V10.0.0.pdf) · § 2.11, pp. 51–53: periodic release using absolute time; historical API manual · Last accessed: 2026-11-25
 
 ### [M24-L3 – Sampling, Timers, Interrupts and Data Buffers](30-M24-L03.md)
 
-- [ETH Zurich – Embedded Systems, 227-0124-00L (Monowlith internal curriculum group G5)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?ansicht=KATALOGDATEN&lang=en&lerneinheitId=204662&semkez=2026W) · Autumn 2026 catalogue: course description and objectives; curricular orientation, no equivalence assessment · Last accessed: 2026-11-22
-- [Arm CMSIS-Core – Interrupts and Exceptions (NVIC)](https://arm-software.github.io/CMSIS_6/latest/Core/group__NVIC__gr.html) · Interrupts and Exceptions (NVIC); Subject relevance: interrupts in data transfer (S2: Interrupts and data handover) · Last accessed: 2026-11-22
-- [Espressif – ESP-IDF Programming Guide v3.3.4: FreeRTOS](https://docs.espressif.com/projects/esp-idf/en/v3.3.4/api-reference/system/freertos.html) · xQueueSendToBackFromISR(): data transfer from interrupts; version-specific ESP-IDF reference, relevance to S2: Interrupts and data handover · Last accessed: 2026-11-25
+- [Arm CMSIS-Core – Interrupts and Exceptions (NVIC)](https://arm-software.github.io/CMSIS_6/latest/Core/group__NVIC__gr.html) · [M24-L03](30-M24-L03.md): Interrupts and Exceptions (NVIC); Subject relevance: interrupts in data transfer (S2: Interrupts and data handover); [M24-L04](30-M24-L04.md): Thematic relevance to lesson: S3: From estimation to testing · Last accessed: 2026-11-22
+- [Espressif – ESP-IDF Programming Guide v3.3.4: FreeRTOS](https://docs.espressif.com/projects/esp-idf/en/v3.3.4/api-reference/system/freertos.html) · [M24-L03](30-M24-L03.md): xQueueSendToBackFromISR(): data transfer from interrupts; version-specific ESP-IDF reference, relevance to S2: Interrupts and data handover; [M24-L05](30-M24-L05.md): xQueueSendToBackFromISR(): data transfer from interrupts; version-specific ESP-IDF reference, relevance to S1: Assignment and verifiable specification · Last accessed: 2026-11-25
 - [FreeRTOS Reference Manual V10.0.0](https://www.freertos.org/media/2018/FreeRTOS_Reference_Manual_V10.0.0.pdf) · § 3.23, pp. 206–209: ISR queue, return value and context switch; historical API manual · Last accessed: 2026-11-25
-- [AVR-LibC – Atomic Blocks](https://avrdudes.github.io/avr-libc/avr-libc-user-manual/group__util__atomic.html) · Atomic Blocks; Thematic relevance to lesson: S4: Concurrency and boundary cases · Last accessed: 2026-11-22
 
 ### [M24-L4 – Real-Time Fundamentals: Latency, Jitter and Deadlines](30-M24-L04.md)
 
-- [ETH Zurich – Embedded Systems, 227-0124-00L (Monowlith internal curriculum group G5)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?ansicht=KATALOGDATEN&lang=en&lerneinheitId=204662&semkez=2026W) · Autumn 2026 catalogue: course description and objectives; curricular orientation, no equivalence assessment · Last accessed: 2026-11-22
-- [Espressif – ESP-Techpedia: Task Control](https://docs.espressif.com/projects/esp-techpedia/en/latest/esp-friends/get-started/code-development/common-freertos-api/task-control.html) · vTaskDelayUntil(): periodic execution and drift; supplementary ESP32 documentation, relevance to S1: Measurable timing quantities · Last accessed: 2026-11-25
 - [FreeRTOS Reference Manual V10.0.0](https://www.freertos.org/media/2018/FreeRTOS_Reference_Manual_V10.0.0.pdf) · § 2.11, pp. 51–53: periodic release using absolute time; historical API manual · Last accessed: 2026-11-25
-- [Arm CMSIS-Core – Interrupts and Exceptions (NVIC)](https://arm-software.github.io/CMSIS_6/latest/Core/group__NVIC__gr.html) · Thematic relevance to lesson: S3: From estimation to testing · Last accessed: 2026-11-22
 
 ### [M24-L5 – Practical Assignment: Testing Data and Timestamps of a Simulated Sensor Node](30-M24-L05.md)
 
-- [ETH Zurich – Embedded Systems, 227-0124-00L (Monowlith internal curriculum group G5)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?ansicht=KATALOGDATEN&lang=en&lerneinheitId=204662&semkez=2026W) · Autumn 2026 catalogue: course description and objectives; curricular orientation, no equivalence assessment · Last accessed: 2026-11-22
-- [AVR-LibC – Atomic Blocks](https://avrdudes.github.io/avr-libc/avr-libc-user-manual/group__util__atomic.html) · ATOMIC_BLOCK and AVR-specific interrupt masking; context for atomic data capture · Last accessed: 2026-11-22
-- [Espressif – ESP-Techpedia: Task Control](https://docs.espressif.com/projects/esp-techpedia/en/latest/esp-friends/get-started/code-development/common-freertos-api/task-control.html) · vTaskDelayUntil(): periodic execution and drift; supplementary ESP32 documentation, relevance to S1: Assignment and verifiable specification · Last accessed: 2026-11-25
 - [FreeRTOS Reference Manual V10.0.0](https://www.freertos.org/media/2018/FreeRTOS_Reference_Manual_V10.0.0.pdf) · § 2.11, pp. 51–53: periodic release using absolute time; historical API manual · Last accessed: 2026-11-25
-- [Espressif – ESP-IDF Programming Guide v3.3.4: FreeRTOS](https://docs.espressif.com/projects/esp-idf/en/v3.3.4/api-reference/system/freertos.html) · xQueueSendToBackFromISR(): data transfer from interrupts; version-specific ESP-IDF reference, relevance to S1: Assignment and verifiable specification · Last accessed: 2026-11-25
 - [FreeRTOS Reference Manual V10.0.0](https://www.freertos.org/media/2018/FreeRTOS_Reference_Manual_V10.0.0.pdf) · § 3.23, pp. 206–209: ISR queue, return value and context switch; historical API manual · Last accessed: 2026-11-25
 
 ### [M25-L1 – Sampling and Reconstruction: Recognising Aliasing in the Time and Frequency Domains](30-M25-L01.md)
 
 - [ETH Zurich – Course Catalogue, Autumn Semester 2026: Communication (Monowlith internal curriculum group G6)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Foundation Core: Discrete-Time and Statistical Signal Processing; Communication Systems; curriculum reference only · Last accessed: 2026-11-25
-- [MIT OpenCourseWare – 2.161 Signal Processing: Continuous and Discrete, Lecture Notes](https://ocw.mit.edu/courses/2-161-signal-processing-continuous-and-discrete-fall-2008/pages/lecture-notes/) · 2.161 Signal Processing: Continuous and Discrete, Lecture Notes (overview/index page); Thematic relevance to lesson: S2: Sampling model · Last accessed: 2026-11-22
-- [MIT OpenCourseWare – 6.341 Discrete-Time Signal Processing, Lecture Notes](https://ocw.mit.edu/courses/6-341-discrete-time-signal-processing-fall-2005/pages/lecture-notes/) · 6.341 Discrete-Time Signal Processing, Lecture Notes (overview/index page); Thematic relevance to lesson: S3: Spectral perspective and reconstruction · Last accessed: 2026-11-22
+- [MIT OpenCourseWare – 2.161 Signal Processing: Continuous and Discrete, Lecture Notes](https://ocw.mit.edu/courses/2-161-signal-processing-continuous-and-discrete-fall-2008/pages/lecture-notes/) · [M25-L01](30-M25-L01.md): 2.161 Signal Processing: Continuous and Discrete, Lecture Notes (overview/index page); Thematic relevance to lesson: S2: Sampling model; [M25-L02](30-M25-L02.md): 2.161 Signal Processing: Continuous and Discrete, Lecture Notes (overview/index page); Thematic relevance to lesson: S2: Convolution and transfer function; [M25-L03](30-M25-L03.md): 2.161 Signal Processing: Continuous and Discrete, Lecture Notes (overview/index page); Thematic relevance to lesson: S4: Filtering and measurement uncertainty · Last accessed: 2026-11-22
+- [MIT OpenCourseWare – 6.341 Discrete-Time Signal Processing, Lecture Notes](https://ocw.mit.edu/courses/6-341-discrete-time-signal-processing-fall-2005/pages/lecture-notes/) · [M25-L01](30-M25-L01.md): 6.341 Discrete-Time Signal Processing, Lecture Notes (overview/index page); Thematic relevance to lesson: S3: Spectral perspective and reconstruction; [M25-L02](30-M25-L02.md): 6.341 Discrete-Time Signal Processing, Lecture Notes (overview/index page); Thematic relevance to lesson: S3: z-Transform and stability · Last accessed: 2026-11-22
 
 ### [M25-L2 – Fourier and z-Transforms: Describing Discrete-Time Systems and Filters](30-M25-L02.md)
 
 - [ETH Zurich – Course Catalogue, Autumn Semester 2026: Communication (Monowlith internal curriculum group G6)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Foundation Core: Discrete-Time and Statistical Signal Processing; Communication Systems; curriculum reference only · Last accessed: 2026-11-25
-- [MIT OpenCourseWare – 2.161 Signal Processing: Continuous and Discrete, Lecture Notes](https://ocw.mit.edu/courses/2-161-signal-processing-continuous-and-discrete-fall-2008/pages/lecture-notes/) · 2.161 Signal Processing: Continuous and Discrete, Lecture Notes (overview/index page); Thematic relevance to lesson: S2: Convolution and transfer function · Last accessed: 2026-11-22
-- [MIT OpenCourseWare – 6.341 Discrete-Time Signal Processing, Lecture Notes](https://ocw.mit.edu/courses/6-341-discrete-time-signal-processing-fall-2005/pages/lecture-notes/) · 6.341 Discrete-Time Signal Processing, Lecture Notes (overview/index page); Thematic relevance to lesson: S3: z-Transform and stability · Last accessed: 2026-11-22
 
 ### [M25-L3 – Random Signals, Correlation and Noise: From Model to Measurable Quantity](30-M25-L03.md)
 
 - [ETH Zurich – Course Catalogue, Autumn Semester 2026: Communication (Monowlith internal curriculum group G6)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Foundation Core: Discrete-Time and Statistical Signal Processing; Communication Systems; curriculum reference only · Last accessed: 2026-11-25
-- [MIT OpenCourseWare – 2.161 Signal Processing: Continuous and Discrete, Lecture Notes](https://ocw.mit.edu/courses/2-161-signal-processing-continuous-and-discrete-fall-2008/pages/lecture-notes/) · 2.161 Signal Processing: Continuous and Discrete, Lecture Notes (overview/index page); Thematic relevance to lesson: S4: Filtering and measurement uncertainty · Last accessed: 2026-11-22
 - [MIT OpenCourseWare – 6.450 Principles of Digital Communication I, Lecture Notes](https://ocw.mit.edu/courses/6-450-principles-of-digital-communication-i-fall-2009/pages/lecture-notes/) · Thematic relevance to lesson: S2: White noise and power spectral density (overview/metadata page) · Last accessed: 2026-11-22
 
 ### [M25-L4 – Digital Transmission: Baseband, Symbol Decisions and Intersymbol Interference](30-M25-L04.md)
@@ -819,84 +735,66 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 ### [M26-L1 – Nonlinear Dynamics: Equilibria, Local Linearisation and Phase Portrait](30-M26-L01.md)
 
-- [ETH Zurich – Communications, Control, and Signal Processing](https://ethz.ch/content/dam/ethz/special-interest/itet/department/Studies/Master/MSc_CommunicationsControl%2CandSignalProcessing.pdf) · p. 2, Systems and Control (Advanced Core): Nonlinear Systems and Control; curriculum reference for internal group G2, not a semester-specific record · Last accessed: 2026-11-25
-- [Russ Tedrake, MIT – Underactuated Robotics, Nonlinear Planning and Control / Lyapunov Analysis](https://underactuated.mit.edu/) · Underactuated Robotics, Nonlinear Planning and Control / Lyapunov Analysis (overview/index page); Thematic relevance to lesson: S1: Nonlinear state model · Last accessed: 2026-11-22
+- [ETH Zurich – Communications, Control, and Signal Processing](https://ethz.ch/content/dam/ethz/special-interest/itet/department/Studies/Master/MSc_CommunicationsControl%2CandSignalProcessing.pdf) · [M26-L01](30-M26-L01.md): p. 2, Systems and Control (Advanced Core): Nonlinear Systems and Control; curriculum reference for internal group G2, not a semester-specific record; [M26-L02](30-M26-L02.md): p. 2, Systems and Control (Advanced Core): Nonlinear Systems and Control; curriculum reference for internal group G2, not a semester-specific record; [M26-L03](30-M26-L03.md): p. 2, Systems and Control (Advanced Core): Recursive Estimation; curriculum reference for internal group G2, not a semester-specific record; [M26-L04](30-M26-L04.md): p. 2, Systems and Control (Advanced Core): Dynamic Programming and Optimal Control; curriculum reference for internal group G2, not a semester-specific record; [M26-L05](30-M26-L05.md): p. 2, Systems and Control (Advanced Core): Model Predictive Control; curriculum reference for internal group G2, not a semester-specific record; [M26-L06](30-M26-L06.md): p. 2, Systems and Control (Advanced Core): Model Predictive Control; Linear System Theory; curriculum reference for internal group G2, not a semester-specific record · Last accessed: 2026-11-25
+- [Russ Tedrake, MIT – Underactuated Robotics, Nonlinear Planning and Control / Lyapunov Analysis](https://underactuated.mit.edu/) · [M26-L01](30-M26-L01.md): Underactuated Robotics, Nonlinear Planning and Control / Lyapunov Analysis (overview/index page); Thematic relevance to lesson: S1: Nonlinear state model; [M26-L02](30-M26-L02.md): Underactuated Robotics, Nonlinear Planning and Control / Lyapunov Analysis (overview/index page); Thematic relevance to lesson: S1: Stability as a property of trajectories · Last accessed: 2026-11-22
 
 ### [M26-L2 – Stability Analysis with Lyapunov Functions and Basins of Attraction](30-M26-L02.md)
 
-- [ETH Zurich – Communications, Control, and Signal Processing](https://ethz.ch/content/dam/ethz/special-interest/itet/department/Studies/Master/MSc_CommunicationsControl%2CandSignalProcessing.pdf) · p. 2, Systems and Control (Advanced Core): Nonlinear Systems and Control; curriculum reference for internal group G2, not a semester-specific record · Last accessed: 2026-11-25
-- [Russ Tedrake, MIT – Underactuated Robotics, Nonlinear Planning and Control / Lyapunov Analysis](https://underactuated.mit.edu/) · Underactuated Robotics, Nonlinear Planning and Control / Lyapunov Analysis (overview/index page); Thematic relevance to lesson: S1: Stability as a property of trajectories · Last accessed: 2026-11-22
 
 ### [M26-L3 – State and Disturbance Estimation: Recursive Filters and Model Uncertainty](30-M26-L03.md)
 
-- [ETH Zurich – Communications, Control, and Signal Processing](https://ethz.ch/content/dam/ethz/special-interest/itet/department/Studies/Master/MSc_CommunicationsControl%2CandSignalProcessing.pdf) · p. 2, Systems and Control (Advanced Core): Recursive Estimation; curriculum reference for internal group G2, not a semester-specific record · Last accessed: 2026-11-25
-- [Stanford EE363 – Linear Dynamical Systems, Lecture Slides: LQR and Kalman Filter](https://ee363.stanford.edu/lectures.html) · Lecture Slides: LQR and Kalman Filter; Reference listed for the lesson “State and Disturbance Estimation: Recursive Filters and Model Uncertainty” · Last accessed: 2026-11-22
+- [Stanford EE363 – Linear Dynamical Systems, Lecture Slides: LQR and Kalman Filter](https://ee363.stanford.edu/lectures.html) · [M26-L03](30-M26-L03.md): Lecture Slides: LQR and Kalman Filter; Reference listed for the lesson “State and Disturbance Estimation: Recursive Filters and Model Uncertainty”; [M26-L04](30-M26-L04.md): Lecture Slides: LQR and Kalman Filter; Reference listed for the lesson “Finite-Horizon Optimal Control with Input Constraints”; [M26-L06](30-M26-L06.md): Lecture Slides: LQR and Kalman Filter; Reference listed for the lesson “Specialisation Project: Comparing Linear Control and MPC for a Thermal System under Disturbances” · Last accessed: 2026-11-22
 
 ### [M26-L4 – Finite-Horizon Optimal Control with Input Constraints](30-M26-L04.md)
 
-- [ETH Zurich – Communications, Control, and Signal Processing](https://ethz.ch/content/dam/ethz/special-interest/itet/department/Studies/Master/MSc_CommunicationsControl%2CandSignalProcessing.pdf) · p. 2, Systems and Control (Advanced Core): Dynamic Programming and Optimal Control; curriculum reference for internal group G2, not a semester-specific record · Last accessed: 2026-11-25
-- [Stanford EE363 – Linear Dynamical Systems, Lecture Slides: LQR and Kalman Filter](https://ee363.stanford.edu/lectures.html) · Lecture Slides: LQR and Kalman Filter; Reference listed for the lesson “Finite-Horizon Optimal Control with Input Constraints” · Last accessed: 2026-11-22
-- [Rawlings, Mayne, Diehl – Model Predictive Control: Theory, Computation, and Design, 2nd edition, book website](https://sites.engineering.ucsb.edu/~jbraw/mpc/index.html) · Model Predictive Control: Theory, Computation, and Design, 2nd edition, book website (overview/index page); Thematic relevance to lesson: S1: Cost and horizon · Last accessed: 2026-11-22
+- [Rawlings, Mayne, Diehl – Model Predictive Control: Theory, Computation, and Design, 2nd edition, book website](https://sites.engineering.ucsb.edu/~jbraw/mpc/index.html) · [M26-L04](30-M26-L04.md): Model Predictive Control: Theory, Computation, and Design, 2nd edition, book website (overview/index page); Thematic relevance to lesson: S1: Cost and horizon; [M26-L05](30-M26-L05.md): Model Predictive Control: Theory, Computation, and Design, 2nd edition, book website (overview/index page); Thematic relevance to lesson: S3: Recursive feasibility and stability; [M26-L06](30-M26-L06.md): Thematic relevance to lesson: S2: Two controllers and objective function (overview/metadata page) · Last accessed: 2026-11-22
 
 ### [M26-L5 – Model Predictive Control: Receding Horizon, Constraints and Limits of Robustness](30-M26-L05.md)
 
-- [ETH Zurich – Communications, Control, and Signal Processing](https://ethz.ch/content/dam/ethz/special-interest/itet/department/Studies/Master/MSc_CommunicationsControl%2CandSignalProcessing.pdf) · p. 2, Systems and Control (Advanced Core): Model Predictive Control; curriculum reference for internal group G2, not a semester-specific record · Last accessed: 2026-11-25
-- [Rawlings, Mayne, Diehl – Model Predictive Control: Theory, Computation, and Design, 2nd edition, book website](https://sites.engineering.ucsb.edu/~jbraw/mpc/index.html) · Model Predictive Control: Theory, Computation, and Design, 2nd edition, book website (overview/index page); Thematic relevance to lesson: S3: Recursive feasibility and stability · Last accessed: 2026-11-22
 
 ### [M26-L6 – Specialisation Project: Comparing Linear Control and MPC for a Thermal System under Disturbances](30-M26-L06.md)
 
-- [ETH Zurich – Communications, Control, and Signal Processing](https://ethz.ch/content/dam/ethz/special-interest/itet/department/Studies/Master/MSc_CommunicationsControl%2CandSignalProcessing.pdf) · p. 2, Systems and Control (Advanced Core): Model Predictive Control; Linear System Theory; curriculum reference for internal group G2, not a semester-specific record · Last accessed: 2026-11-25
-- [Rawlings, Mayne, Diehl – Model Predictive Control: Theory, Computation, and Design, 2nd edition, book website](https://sites.engineering.ucsb.edu/~jbraw/mpc/index.html) · Thematic relevance to lesson: S2: Two controllers and objective function (overview/metadata page) · Last accessed: 2026-11-22
-- [Stanford EE363 – Linear Dynamical Systems, Lecture Slides: LQR and Kalman Filter](https://ee363.stanford.edu/lectures.html) · Lecture Slides: LQR and Kalman Filter; Reference listed for the lesson “Specialisation Project: Comparing Linear Control and MPC for a Thermal System under Disturbances” · Last accessed: 2026-11-22
 
 ### [M27-L1 – Network Modelling, the Per-Unit System and the Bus Admittance Matrix](30-M27-L01.md)
 
-- [ETH Zurich – Electric Energy Engineering (Monowlith internal curriculum group G3)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=124619&ansicht=1&lang=en&seite=1&semkez=2026W) · Autumn 2026 course list: track and foundation core; curricular orientation, no equivalence assessment · Last accessed: 2026-11-22
+- [ETH Zurich – Electric Energy Engineering (Monowlith internal curriculum group G3)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=124619&ansicht=1&lang=en&seite=1&semkez=2026W) · Autumn 2026 course list: track and foundation core; curricular orientation, no equivalence assessment; Used in: [M27-L01](30-M27-L01.md), [M27-L02](30-M27-L02.md), [M27-L03](30-M27-L03.md), [M27-L04](30-M27-L04.md), [M27-L05](30-M27-L05.md), [M27-L06](30-M27-L06.md) · Last accessed: 2026-11-22
 - [MATPOWER – AC Power Flow, User's Manual](https://matpower.app/manual/matpower/ACPowerFlow.html) · Thematic relevance to lesson: S4: Power balance · Last accessed: 2026-11-22
-- [MIT OpenCourseWare – 6.061, Introduction to Symmetrical Components](https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/resources/mit6_061s11_ch4/) · Chapter 4: symmetrical components as further study of network modelling; PDF resource page accessed, PDF not reviewed · Last accessed: 2026-11-22
+- [MIT OpenCourseWare – 6.061, Introduction to Symmetrical Components](https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/resources/mit6_061s11_ch4/) · [M27-L01](30-M27-L01.md): Chapter 4: symmetrical components as further study of network modelling; PDF resource page accessed, PDF not reviewed; [M27-L03](30-M27-L03.md): 6.061, Introduction to Symmetrical Components; Thematic relevance to lesson: S1: Fortescue transformation · Last accessed: 2026-11-22
 
 ### [M27-L2 – AC Power Flow: Bus Types, the Newton-Raphson Method and Voltage Limits](30-M27-L02.md)
 
-- [ETH Zurich – Electric Energy Engineering (Monowlith internal curriculum group G3)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=124619&ansicht=1&lang=en&seite=1&semkez=2026W) · Autumn 2026 course list: track and foundation core; curricular orientation, no equivalence assessment · Last accessed: 2026-11-22
 - [MATPOWER – AC Power Flow, User's Manual](https://matpower.app/manual/matpower/ACPowerFlow.html) · AC Power Flow, User's Manual; Subject relevance: AC power flow and bus types (S1: Bus types and degrees of freedom) · Last accessed: 2026-11-22
 
 ### [M27-L3 – Unbalanced Networks: Symmetrical Components and Model-Based Fault Analysis](30-M27-L03.md)
 
-- [ETH Zurich – Electric Energy Engineering (Monowlith internal curriculum group G3)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=124619&ansicht=1&lang=en&seite=1&semkez=2026W) · Autumn 2026 course list: track and foundation core; curricular orientation, no equivalence assessment · Last accessed: 2026-11-22
-- [MIT OpenCourseWare – 6.061, Introduction to Symmetrical Components](https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/resources/mit6_061s11_ch4/) · 6.061, Introduction to Symmetrical Components; Thematic relevance to lesson: S1: Fortescue transformation · Last accessed: 2026-11-22
 
 ### [M27-L4 – Power Electronic Systems: Switching Losses, Resonance and Soft Switching](30-M27-L04.md)
 
-- [ETH Zurich – Electric Energy Engineering (Monowlith internal curriculum group G3)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=124619&ansicht=1&lang=en&seite=1&semkez=2026W) · Autumn 2026 course list: track and foundation core; curricular orientation, no equivalence assessment · Last accessed: 2026-11-22
 - [MIT OpenCourseWare – 6.622, Power Electronics, Lectures 33–36](https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/video_galleries/video-lectures/) · Lectures 33–36; Reference listed for the lesson “Power Electronic Systems: Switching Losses, Resonance and Soft Switching” · Last accessed: 2026-11-22
 
 ### [M27-L5 – Three-Phase Converters: Space Vector Modulation and Assessment of Modulation Limits](30-M27-L05.md)
 
-- [ETH Zurich – Electric Energy Engineering (Monowlith internal curriculum group G3)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=124619&ansicht=1&lang=en&seite=1&semkez=2026W) · Autumn 2026 course list: track and foundation core; curricular orientation, no equivalence assessment · Last accessed: 2026-11-22
-- [Imperix – Space Vector Modulation, TN145](https://imperix.com/doc/implementation/space-vector-modulation) · Space Vector Modulation, TN145; Subject relevance: space vector modulation and dwell times (S2: Dwell times as a weighted average) · Last accessed: 2026-11-22
+- [Imperix – Space Vector Modulation, TN145](https://imperix.com/doc/implementation/space-vector-modulation) · [M27-L05](30-M27-L05.md): Space Vector Modulation, TN145; Subject relevance: space vector modulation and dwell times (S2: Dwell times as a weighted average); [M27-L06](30-M27-L06.md): Thematic relevance to lesson: S3: Reproducible computational core · Last accessed: 2026-11-22
 
 ### [M27-L6 – Specialisation Project: Converter-Fed Injection into a Small Test Network with Load and Loss Scenarios](30-M27-L06.md)
 
-- [ETH Zurich – Electric Energy Engineering (Monowlith internal curriculum group G3)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=124619&ansicht=1&lang=en&seite=1&semkez=2026W) · Autumn 2026 course list: track and foundation core; curricular orientation, no equivalence assessment · Last accessed: 2026-11-22
 - [MATPOWER – AC Power Flow, User’s Manual](https://matpower.app/manual/matpower/ACPowerFlow.html) · Thematic relevance to lesson: S2: Calculation procedure and losses · Last accessed: 2026-11-22
 - [MIT OpenCourseWare – 6.622, Power Electronics, Lectures 33–36](https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/video_galleries/video-lectures/) · Lectures 33–36; Reference listed for the lesson “Specialisation Project: Converter-Fed Injection into a Small Test Network with Load and Loss Scenarios” · Last accessed: 2026-11-22
-- [Imperix – Space Vector Modulation, TN145](https://imperix.com/doc/implementation/space-vector-modulation) · Thematic relevance to lesson: S3: Reproducible computational core · Last accessed: 2026-11-22
 
 ### [M28-L1 – Specification of a Mixed-Signal Measurement Chain: Noise and Error Budget](30-M28-L01.md)
 
 - [ETH Zurich – Electronics and Photonics (Monowlith internal curriculum group G4)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Autumn 2026 course catalogue: track listing; curricular orientation, no equivalence assessment · Last accessed: 2026-11-25
-- [Analog Devices – Defining and Testing Dynamic Parameters in High-Speed ADCs](https://www.analog.com/en/resources/technical-articles/defining-and-testing-dynamic-parameters-in-highspeed-adcs-part-1.html) · Thematic relevance to lesson: S4: Specification matrix · Last accessed: 2026-11-22
+- [Analog Devices – Defining and Testing Dynamic Parameters in High-Speed ADCs](https://www.analog.com/en/resources/technical-articles/defining-and-testing-dynamic-parameters-in-highspeed-adcs-part-1.html) · [M28-L01](30-M28-L01.md): Thematic relevance to lesson: S4: Specification matrix; [M28-L02](30-M28-L02.md): Defining and Testing Dynamic Parameters in High-Speed ADCs; Lesson relevance: dynamic ADC parameters (S3: Dynamic metrics); [M28-L06](30-M28-L06.md): Thematic relevance to lesson: S1: Project brief and acceptance criteria · Last accessed: 2026-11-22
 
 ### [M28-L2 – Data Converters: Sampling, Quantisation, Linearity Errors and Effective Resolution](30-M28-L02.md)
 
 - [ETH Zurich – Electronics and Photonics (Monowlith internal curriculum group G4)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Autumn 2026 course catalogue: track listing; curricular orientation, no equivalence assessment · Last accessed: 2026-11-25
-- [Analog Devices – Defining and Testing Dynamic Parameters in High-Speed ADCs](https://www.analog.com/en/resources/technical-articles/defining-and-testing-dynamic-parameters-in-highspeed-adcs-part-1.html) · Defining and Testing Dynamic Parameters in High-Speed ADCs; Lesson relevance: dynamic ADC parameters (S3: Dynamic metrics) · Last accessed: 2026-11-22
 
 ### [M28-L3 – ADC and DAC Architectures: Comparing SAR, Pipeline and Delta-Sigma Approaches](30-M28-L03.md)
 
 - [ETH Zurich – Electronics and Photonics (Monowlith internal curriculum group G4)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Autumn 2026 course catalogue: track listing; curricular orientation, no equivalence assessment · Last accessed: 2026-11-25
 - [Analog Devices – Analog-to-Digital Converter Architectures and Choices for System Design](https://www.analog.com/en/resources/analog-dialogue/articles/analog-to-digital-converter-architectures-and-choices.html) · Analog-to-Digital Converter Architectures and Choices for System Design; Lesson relevance: ADC architecture selection (S4: Architecture selection) · Last accessed: 2026-11-22
-- [Analog Devices – Understanding SAR ADCs](https://www.analog.com/en/resources/technical-articles/2022/07/16/07/42/successive-approximation-registers-sar-and-flash-adcs.html) · Understanding SAR ADCs; Lesson relevance: SAR conversion principle (S1: SAR as a binary search) · Last accessed: 2026-11-22
+- [Analog Devices – Understanding SAR ADCs](https://www.analog.com/en/resources/technical-articles/2022/07/16/07/42/successive-approximation-registers-sar-and-flash-adcs.html) · [M28-L03](30-M28-L03.md): Understanding SAR ADCs; Lesson relevance: SAR conversion principle (S1: SAR as a binary search); [M28-L06](30-M28-L06.md): Thematic relevance to lesson: S2: Model and independent reference · Last accessed: 2026-11-22
 
 ### [M28-L4 – Transistor-Level CMOS Logic: Robustness, Switching Energy and Delay](30-M28-L04.md)
 
@@ -906,15 +804,12 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 ### [M28-L5 – Integrated Digital Design: Data Paths, Critical Paths and Layout Parasitics](30-M28-L05.md)
 
 - [ETH Zurich – Electronics and Photonics (Monowlith internal curriculum group G4)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Autumn 2026 course catalogue: track listing; curricular orientation, no equivalence assessment · Last accessed: 2026-11-25
-- [MIT OCW – 6.004, Sequential Logic](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c5/c5s1/) · 6.004, Sequential Logic; Lesson relevance: registers and sequential logic (S1: Registers and data paths) · Last accessed: 2026-11-22
+- [MIT OCW – 6.004, Sequential Logic](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c5/c5s1/) · [M28-L05](30-M28-L05.md): 6.004, Sequential Logic; Lesson relevance: registers and sequential logic (S1: Registers and data paths); [M28-L06](30-M28-L06.md): Thematic relevance to lesson: S2: Model and independent reference · Last accessed: 2026-11-22
 - [MIT OCW – 6.004, Performance Measures and Pipelining](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c7/c7s1/) · 6.004, Performance Measures and Pipelining; Lesson relevance: pipelining and latency (S3: Pipelining and interface latency) · Last accessed: 2026-11-22
 
 ### [M28-L6 – Specialisation Project: A Virtual Data Converter Interface from Specification to Verification](30-M28-L06.md)
 
 - [ETH Zurich – Electronics and Photonics (Monowlith internal curriculum group G4)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Autumn 2026 course catalogue: track listing; curricular orientation, no equivalence assessment · Last accessed: 2026-11-25
-- [Analog Devices – Defining and Testing Dynamic Parameters in High-Speed ADCs](https://www.analog.com/en/resources/technical-articles/defining-and-testing-dynamic-parameters-in-highspeed-adcs-part-1.html) · Thematic relevance to lesson: S1: Project brief and acceptance criteria · Last accessed: 2026-11-22
-- [Analog Devices – Understanding SAR ADCs](https://www.analog.com/en/resources/technical-articles/2022/07/16/07/42/successive-approximation-registers-sar-and-flash-adcs.html) · Thematic relevance to lesson: S2: Model and independent reference · Last accessed: 2026-11-22
-- [MIT OCW – 6.004, Sequential Logic](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c5/c5s1/) · Thematic relevance to lesson: S2: Model and independent reference · Last accessed: 2026-11-22
 
 ### [M29-L1 – Hardware–Software Interface and Performance Model: Workload and Bottlenecks](30-M29-L01.md)
 
@@ -925,98 +820,75 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 - [ETH Zurich – Computers and Networks (Monowlith internal curriculum group G5)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Autumn 2026 course catalogue: track listing; curricular orientation, no equivalence assessment · Last accessed: 2026-11-25
 - [MIT OCW – 6.004, Lecture Notes: Pipelining, Memory Hierarchy, Parallel Processing](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/pages/lecture-notes/) · Lecture Notes: Pipelining, Memory Hierarchy, Parallel Processing; Reference listed for the lesson “Memory Hierarchy: Cache, Main Memory and DMA for Continuous Data Streams” · Last accessed: 2026-11-22
-- [Linux Kernel – Dynamic DMA mapping Guide (6.12)](https://docs.kernel.org/6.12/core-api/dma-api-howto.html) · Dynamic DMA mapping Guide (6.12); Lesson relevance: DMA and ownership transfer (S3: DMA and ownership) · Last accessed: 2026-11-22
+- [Linux Kernel – Dynamic DMA mapping Guide (6.12)](https://docs.kernel.org/6.12/core-api/dma-api-howto.html) · [M29-L02](30-M29-L02.md): Dynamic DMA mapping Guide (6.12); Lesson relevance: DMA and ownership transfer (S3: DMA and ownership); [M29-L03](30-M29-L03.md): Dynamic DMA mapping Guide (6.12); Lesson relevance: DMA data transfer (S3: Publishing a sensor block); [M29-L04](30-M29-L04.md): Thematic relevance to lesson: S4: Interface contract; [M29-L06](30-M29-L06.md): Thematic relevance to lesson: S5: Further work and submission · Last accessed: 2026-11-22
 
 ### [M29-L3 – Parallel Systems, Coherence and Consistency: Implications for Embedded Processing](30-M29-L03.md)
 
 - [ETH Zurich – Computers and Networks (Monowlith internal curriculum group G5)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Autumn 2026 course catalogue: track listing; curricular orientation, no equivalence assessment · Last accessed: 2026-11-25
 - [MIT OCW – 6.004, Lecture Notes: Pipelining, Memory Hierarchy, Parallel Processing](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/pages/lecture-notes/) · Lecture Notes: Pipelining, Memory Hierarchy, Parallel Processing; Reference listed for the lesson “Parallel Systems, Coherence and Consistency: Implications for Embedded Processing” · Last accessed: 2026-11-22
-- [Leif Lindholm (Arm Community) – Memory access ordering part 3: Memory access ordering in the Arm Architecture (2013)](https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/memory-access-ordering-part-3---memory-access-ordering-in-the-arm-architecture) · Sections Memory types, Barriers and Shareability domains: supplementary technical explanation of memory ordering, DMB, DSB and ISB using older Arm architectures; not validation of a specific implementation · Last accessed: 2026-11-25
-- [Linux Kernel – Dynamic DMA mapping Guide (6.12)](https://docs.kernel.org/6.12/core-api/dma-api-howto.html) · Dynamic DMA mapping Guide (6.12); Lesson relevance: DMA data transfer (S3: Publishing a sensor block) · Last accessed: 2026-11-22
+- [Leif Lindholm (Arm Community) – Memory access ordering part 3: Memory access ordering in the Arm Architecture (2013)](https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/memory-access-ordering-part-3---memory-access-ordering-in-the-arm-architecture) · Sections Memory types, Barriers and Shareability domains: supplementary technical explanation of memory ordering, DMB, DSB and ISB using older Arm architectures; not validation of a specific implementation; Used in: [M29-L03](30-M29-L03.md), [M29-L06](30-M29-L06.md) · Last accessed: 2026-11-25
 
 ### [M29-L4 – Specialised Acceleration: Hardware–Software Partitioning and Data Transfer](30-M29-L04.md)
 
 - [ETH Zurich – Computers and Networks (Monowlith internal curriculum group G5)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Autumn 2026 course catalogue: track listing; curricular orientation, no equivalence assessment · Last accessed: 2026-11-25
 - [MIT OCW – 6.004, Lecture Notes: Pipelining, Memory Hierarchy, Parallel Processing](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/pages/lecture-notes/) · Lecture Notes: Pipelining, Memory Hierarchy, Parallel Processing; Reference listed for the lesson “Specialised Acceleration: Hardware–Software Partitioning and Data Transfer” · Last accessed: 2026-11-22
-- [Linux Kernel – Dynamic DMA mapping Guide (6.12)](https://docs.kernel.org/6.12/core-api/dma-api-howto.html) · Thematic relevance to lesson: S4: Interface contract · Last accessed: 2026-11-22
 
 ### [M29-L5 – Embedded Control under Timing Constraints: Latency Paths and Test Strategies](30-M29-L05.md)
 
 - [ETH Zurich – Computers and Networks (Monowlith internal curriculum group G5)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Autumn 2026 course catalogue: track listing; curricular orientation, no equivalence assessment · Last accessed: 2026-11-25
-- [ETH Zurich – Embedded Control Systems (Monowlith internal curriculum group G5)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?ansicht=KATALOGDATEN&lang=en&lerneinheitId=203755&semkez=2026W) · Autumn 2026 catalogue: course 151-0593-00L; curricular orientation, no equivalence assessment · Last accessed: 2026-11-22
+- [ETH Zurich – Embedded Control Systems (Monowlith internal curriculum group G5)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?ansicht=KATALOGDATEN&lang=en&lerneinheitId=203755&semkez=2026W) · Autumn 2026 catalogue: course 151-0593-00L; curricular orientation, no equivalence assessment; Used in: [M29-L05](30-M29-L05.md), [M29-L06](30-M29-L06.md) · Last accessed: 2026-11-22
 - [MIT OCW – 6.004, Lecture Notes: Pipelining, Memory Hierarchy, Parallel Processing](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/pages/lecture-notes/) · Lecture Notes: Pipelining, Memory Hierarchy, Parallel Processing; Reference listed for the lesson “Embedded Control under Timing Constraints: Latency Paths and Test Strategies” · Last accessed: 2026-11-22
 
 ### [M29-L6 – Specialisation Project: Measuring and Comparing Two Architectures for a Sensor–Controller Chain](30-M29-L06.md)
 
 - [ETH Zurich – Computers and Networks (Monowlith internal curriculum group G5)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Autumn 2026 course catalogue: track listing; curricular orientation, no equivalence assessment · Last accessed: 2026-11-25
-- [ETH Zurich – Embedded Control Systems (Monowlith internal curriculum group G5)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?ansicht=KATALOGDATEN&lang=en&lerneinheitId=203755&semkez=2026W) · Autumn 2026 catalogue: course 151-0593-00L; curricular orientation, no equivalence assessment · Last accessed: 2026-11-22
 - [MIT OCW – 6.004, Lecture Notes: Pipelining, Memory Hierarchy, Parallel Processing](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/pages/lecture-notes/) · Lecture Notes: Pipelining, Memory Hierarchy, Parallel Processing; Reference listed for the lesson “Specialisation Project: Measuring and Comparing Two Architectures for a Sensor–Controller Chain” · Last accessed: 2026-11-22
-- [Linux Kernel – Dynamic DMA mapping Guide (6.12)](https://docs.kernel.org/6.12/core-api/dma-api-howto.html) · Thematic relevance to lesson: S5: Further work and submission · Last accessed: 2026-11-22
-- [Leif Lindholm (Arm Community) – Memory access ordering part 3: Memory access ordering in the Arm Architecture (2013)](https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/memory-access-ordering-part-3---memory-access-ordering-in-the-arm-architecture) · Sections Memory types, Barriers and Shareability domains: supplementary technical explanation of memory ordering, DMB, DSB and ISB using older Arm architectures; not validation of a specific implementation · Last accessed: 2026-11-25
 
 ### [M30-L1 – Entropy and Mutual Information: What a Signal Reveals about Its Source](30-M30-L01.md)
 
 - [ETH Zurich – Course Catalogue, Autumn Semester 2026: Communication (Monowlith internal curriculum group G6)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Advanced Core: Information Theory I; Optical Communication Fundamentals; curriculum reference only · Last accessed: 2026-11-25
-- [MIT OCW – 6.441 Information Theory, Lecture Notes](https://ocw.mit.edu/courses/6-441-information-theory-spring-2010/pages/lecture-notes/) · 6.441 Information Theory, Lecture Notes; Lesson relevance: information and entropy (S1: Information as a measure of surprise) · Last accessed: 2026-11-22
+- [MIT OCW – 6.441 Information Theory, Lecture Notes](https://ocw.mit.edu/courses/6-441-information-theory-spring-2010/pages/lecture-notes/) · [M30-L01](30-M30-L01.md): 6.441 Information Theory, Lecture Notes; Lesson relevance: information and entropy (S1: Information as a measure of surprise); [M30-L02](30-M30-L02.md): 6.441 Information Theory, Lecture Notes; Lesson relevance: source coding (S2: Kraft inequality and the Huffman algorithm); [M30-L03](30-M30-L03.md): 6.441 Information Theory, Lecture Notes; Lesson relevance: channel capacity (S1: From the transition law to capacity); [M30-L05](30-M30-L05.md): Lecture notes index for channels and information theory; index only, individual proofs not reviewed; [M30-L06](30-M30-L06.md): Lecture notes index for channels and information theory; index only, individual proofs not reviewed · Last accessed: 2026-11-22
 
 ### [M30-L2 – Source Coding, Typical Sequences and Compression Limits](30-M30-L02.md)
 
 - [ETH Zurich – Course Catalogue, Autumn Semester 2026: Communication (Monowlith internal curriculum group G6)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Advanced Core: Information Theory I; Optical Communication Fundamentals; curriculum reference only · Last accessed: 2026-11-25
-- [MIT OCW – 6.441 Information Theory, Lecture Notes](https://ocw.mit.edu/courses/6-441-information-theory-spring-2010/pages/lecture-notes/) · 6.441 Information Theory, Lecture Notes; Lesson relevance: source coding (S2: Kraft inequality and the Huffman algorithm) · Last accessed: 2026-11-22
 
 ### [M30-L3 – Channel Capacity, Channel Coding and the Difference between Information Rate and Raw Bit Rate](30-M30-L03.md)
 
 - [ETH Zurich – Course Catalogue, Autumn Semester 2026: Communication (Monowlith internal curriculum group G6)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Advanced Core: Information Theory I; Optical Communication Fundamentals; curriculum reference only · Last accessed: 2026-11-25
-- [MIT OCW – 6.441 Information Theory, Lecture Notes](https://ocw.mit.edu/courses/6-441-information-theory-spring-2010/pages/lecture-notes/) · 6.441 Information Theory, Lecture Notes; Lesson relevance: channel capacity (S1: From the transition law to capacity) · Last accessed: 2026-11-22
 
 ### [M30-L4 – Optical Transmission Chains: Fibre Attenuation, Dispersion and Receiver Noise](30-M30-L04.md)
 
 - [ETH Zurich – Course Catalogue, Autumn Semester 2026: Communication (Monowlith internal curriculum group G6)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Advanced Core: Information Theory I; Optical Communication Fundamentals; curriculum reference only · Last accessed: 2026-11-25
-- [University of Stuttgart – Optical Communications, course](https://www.inue.uni-stuttgart.de/teaching/OpticalComms/) · Thematic relevance to lesson: S1: Optical chain and power (overview/metadata page) · Last accessed: 2026-11-22
-- [ITU-T – G Supplement 39 (03/2025): Optical system design and engineering considerations](https://www.itu.int/rec/dologin_pub.asp?id=T-REC-G.Sup39-202503-S%21%21PDF-E&lang=e&type=items) · Sections 9.1–9.2: power budget, receiver limits and chromatic dispersion; historical, non-normative edition · Last accessed: 2026-11-25
+- [University of Stuttgart – Optical Communications, course](https://www.inue.uni-stuttgart.de/teaching/OpticalComms/) · [M30-L04](30-M30-L04.md): Thematic relevance to lesson: S1: Optical chain and power (overview/metadata page); [M30-L05](30-M30-L05.md): Thematic relevance to lesson: S1: Intensity versus field (overview/metadata page); [M30-L06](30-M30-L06.md): Thematic relevance to lesson: S1: Project brief and acceptance criteria (overview/metadata page) · Last accessed: 2026-11-22
+- [ITU-T – G Supplement 39 (03/2025): Optical system design and engineering considerations](https://www.itu.int/rec/dologin_pub.asp?id=T-REC-G.Sup39-202503-S%21%21PDF-E&lang=e&type=items) · [M30-L04](30-M30-L04.md): Sections 9.1–9.2: power budget, receiver limits and chromatic dispersion; historical, non-normative edition; [M30-L05](30-M30-L05.md): Sections 7.3.3, 7.4 and 7.5.1: optical reception and modulation methods; historical, non-normative edition; [M30-L06](30-M30-L06.md): Sections 9.1.1–9.1.4: sensitivity, BER target and link budget as design background; not validation of the teaching model; historical, non-normative edition · Last accessed: 2026-11-25
 
 ### [M30-L5 – System Comparison: Direct Detection, Coherent Reception and Presentation of Results](30-M30-L05.md)
 
 - [ETH Zurich – Course Catalogue, Autumn Semester 2026: Communication (Monowlith internal curriculum group G6)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Advanced Core: Information Theory I; Optical Communication Fundamentals; curriculum reference only · Last accessed: 2026-11-25
-- [University of Stuttgart – Optical Communications, course](https://www.inue.uni-stuttgart.de/teaching/OpticalComms/) · Thematic relevance to lesson: S1: Intensity versus field (overview/metadata page) · Last accessed: 2026-11-22
-- [ITU-T – G Supplement 39 (03/2025): Optical system design and engineering considerations](https://www.itu.int/rec/dologin_pub.asp?id=T-REC-G.Sup39-202503-S%21%21PDF-E&lang=e&type=items) · Sections 7.3.3, 7.4 and 7.5.1: optical reception and modulation methods; historical, non-normative edition · Last accessed: 2026-11-25
-- [MIT OCW – 6.441 Information Theory, Lecture Notes](https://ocw.mit.edu/courses/6-441-information-theory-spring-2010/pages/lecture-notes/) · Lecture notes index for channels and information theory; index only, individual proofs not reviewed · Last accessed: 2026-11-22
 
 ### [M30-L6 – Specialisation Project: Evaluating the Bit Error Rate and Reach of a Modelled Optical Link](30-M30-L06.md)
 
 - [ETH Zurich – Course Catalogue, Autumn Semester 2026: Communication (Monowlith internal curriculum group G6)](https://www.vvz.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebot.view?abschnittId=122815&ansicht=1&lang=en&seite=0&semkez=2026W) · Advanced Core: Information Theory I; Optical Communication Fundamentals; curriculum reference only · Last accessed: 2026-11-25
-- [MIT OCW – 6.441 Information Theory, Lecture Notes](https://ocw.mit.edu/courses/6-441-information-theory-spring-2010/pages/lecture-notes/) · Lecture notes index for channels and information theory; index only, individual proofs not reviewed · Last accessed: 2026-11-22
-- [University of Stuttgart – Optical Communications, course](https://www.inue.uni-stuttgart.de/teaching/OpticalComms/) · Thematic relevance to lesson: S1: Project brief and acceptance criteria (overview/metadata page) · Last accessed: 2026-11-22
-- [ITU-T – G Supplement 39 (03/2025): Optical system design and engineering considerations](https://www.itu.int/rec/dologin_pub.asp?id=T-REC-G.Sup39-202503-S%21%21PDF-E&lang=e&type=items) · Sections 9.1.1–9.1.4: sensitivity, BER target and link budget as design background; not validation of the teaching model; historical, non-normative edition · Last accessed: 2026-11-25
 
 ### [M31-L1 – Research Question, Literature and a Testable Hypothesis](30-M31-L01.md)
 
-- [ETH Zurich – Projects and Master’s Thesis (Monowlith internal curriculum group G8)](https://ee.ethz.ch/studies/master-s-programmes/main-master/projects-and-master-thesis.html) · Programme information on projects and master’s thesis; orientation, no endorsement of the Monowlith curriculum · Last accessed: 2026-11-22
-- [The Turing Way – Guide for Reproducible Research](https://book.the-turing-way.org/reproducible-research/reproducible-research/) · Guide for Reproducible Research; Thematic relevance to lesson: S2: State of research and literature review · Last accessed: 2026-11-22
-- [NIST/SEMATECH – Engineering Statistics Handbook, Process Modeling](https://itl.nist.gov/div898/handbook/pmd/pmd_d.htm) · Thematic relevance to lesson: S3: Hypothesis and counter-test (overview/metadata page) · Last accessed: 2026-11-22
+- [ETH Zurich – Projects and Master’s Thesis (Monowlith internal curriculum group G8)](https://ee.ethz.ch/studies/master-s-programmes/main-master/projects-and-master-thesis.html) · Programme information on projects and master’s thesis; orientation, no endorsement of the Monowlith curriculum; Used in: [M31-L01](30-M31-L01.md), [M31-L05](30-M31-L05.md) · Last accessed: 2026-11-22
+- [The Turing Way – Guide for Reproducible Research](https://book.the-turing-way.org/reproducible-research/reproducible-research/) · [M31-L01](30-M31-L01.md): Guide for Reproducible Research; Thematic relevance to lesson: S2: State of research and literature review; [M31-L02](30-M31-L02.md): Guide for Reproducible Research; Thematic relevance to lesson: S3: Reference calculation and checks; [M31-L03](30-M31-L03.md): Guide for Reproducible Research; Lesson relevance: reproducible research artefacts (S1: A computational archive rather than a single results figure); [M31-L04](30-M31-L04.md): Thematic relevance to lesson: S1: What is actually demonstrated?; [M31-L05](30-M31-L05.md): Guide for Reproducible Research; Thematic relevance to lesson: S1: Technical report · Last accessed: 2026-11-22
+- [NIST/SEMATECH – Engineering Statistics Handbook, Process Modeling](https://itl.nist.gov/div898/handbook/pmd/pmd_d.htm) · [M31-L01](30-M31-L01.md): Thematic relevance to lesson: S3: Hypothesis and counter-test (overview/metadata page); [M31-L02](30-M31-L02.md): Engineering Statistics Handbook, Process Modeling (overview/index page); Thematic relevance to lesson: S1: Experimental design; [M31-L04](30-M31-L04.md): Thematic relevance to lesson: S2: Variability of parameter estimation (overview/metadata page) · Last accessed: 2026-11-22
 
 ### [M31-L2 – Experiment or Simulation Plan with Metrics and Reference Methods](30-M31-L02.md)
 
-- [NIST/SEMATECH – Engineering Statistics Handbook, Process Modeling](https://itl.nist.gov/div898/handbook/pmd/pmd_d.htm) · Engineering Statistics Handbook, Process Modeling (overview/index page); Thematic relevance to lesson: S1: Experimental design · Last accessed: 2026-11-22
-- [NIST/SEMATECH – Least Squares](https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd431.htm) · Least Squares; Lesson relevance: least squares as a comparison method (S2: Comparison metrics) · Last accessed: 2026-11-22
-- [The Turing Way – Guide for Reproducible Research](https://book.the-turing-way.org/reproducible-research/reproducible-research/) · Guide for Reproducible Research; Thematic relevance to lesson: S3: Reference calculation and checks · Last accessed: 2026-11-22
+- [NIST/SEMATECH – Least Squares](https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd431.htm) · [M31-L02](30-M31-L02.md): Least Squares; Lesson relevance: least squares as a comparison method (S2: Comparison metrics); [M31-L03](30-M31-L03.md): Least Squares; Subject relevance: least-squares parameter estimation (S2: Parameter estimation) · Last accessed: 2026-11-22
 
 ### [M31-L3 – Reproducible Implementation: Data Provenance, Experimental Log, Configuration and Analysis](30-M31-L03.md)
 
-- [NIST/SEMATECH – Least Squares](https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd431.htm) · Least Squares; Subject relevance: least-squares parameter estimation (S2: Parameter estimation) · Last accessed: 2026-11-22
-- [The Turing Way – Guide for Reproducible Research](https://book.the-turing-way.org/reproducible-research/reproducible-research/) · Guide for Reproducible Research; Lesson relevance: reproducible research artefacts (S1: A computational archive rather than a single results figure) · Last accessed: 2026-11-22
-- [The Turing Way – Research Compendia](https://book.the-turing-way.org/reproducible-research/compendia/) · Research Compendia; Lesson relevance: research compendium structure (S1: A computational archive rather than a single results figure) · Last accessed: 2026-11-22
+- [The Turing Way – Research Compendia](https://book.the-turing-way.org/reproducible-research/compendia/) · [M31-L03](30-M31-L03.md): Research Compendia; Lesson relevance: research compendium structure (S1: A computational archive rather than a single results figure); [M31-L05](30-M31-L05.md): Research Compendia; Thematic relevance to lesson: S4: Self-assessment and submission · Last accessed: 2026-11-22
 
 ### [M31-L4 – Validation, Uncertainty and Critical Discussion of Results](30-M31-L04.md)
 
-- [NIST/SEMATECH – Engineering Statistics Handbook, Process Modeling](https://itl.nist.gov/div898/handbook/pmd/pmd_d.htm) · Thematic relevance to lesson: S2: Variability of parameter estimation (overview/metadata page) · Last accessed: 2026-11-22
 - [NIST/SEMATECH – Prediction](https://itl.nist.gov/div898/handbook/pmd/section1/pmd132.htm) · Prediction; Lesson relevance: prediction and model limits (S3: Sensitivity and model limits) · Last accessed: 2026-11-22
-- [The Turing Way – Guide for Reproducible Research](https://book.the-turing-way.org/reproducible-research/reproducible-research/) · Thematic relevance to lesson: S1: What is actually demonstrated? · Last accessed: 2026-11-22
 
 ### [M31-L5 – Technical Report, Presentation and Technical Self-assessment](30-M31-L05.md)
 
-- [ETH Zurich – Projects and Master’s Thesis (Monowlith internal curriculum group G8)](https://ee.ethz.ch/studies/master-s-programmes/main-master/projects-and-master-thesis.html) · Programme information on projects and master’s thesis; orientation, no endorsement of the Monowlith curriculum · Last accessed: 2026-11-22
-- [The Turing Way – Research Compendia](https://book.the-turing-way.org/reproducible-research/compendia/) · Research Compendia; Thematic relevance to lesson: S4: Self-assessment and submission · Last accessed: 2026-11-22
-- [The Turing Way – Guide for Reproducible Research](https://book.the-turing-way.org/reproducible-research/reproducible-research/) · Guide for Reproducible Research; Thematic relevance to lesson: S1: Technical report · Last accessed: 2026-11-22
 
-**Sources accessed:** 19.11.2026.
