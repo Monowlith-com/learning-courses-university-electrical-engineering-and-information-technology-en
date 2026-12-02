@@ -368,7 +368,7 @@ All 31 modules and 171 lessons are available in German and English. The independ
 ## Curricular Evidence {#S4}
 
 - [KIT – B.Sc. Electrical Engineering and Information Technology, module handbook summer semester 2026 (06 March 2026)](https://s.kit.edu/mhb-etit-bsc23) · SPO 2023, sections 11.4 and 12.41, Lineare Elektrische Netze (M-ETIT-106417); curriculum evidence · Last accessed: 2026-11-25
-- [TUM – B.Sc. Elektrotechnik und Informationstechnik, Modulhandbuch 23.07.2025](https://www.cit.tum.de/fileadmin/w00byx/cit/Studium/Studiengaenge/Bachelor_Elektrotechnik_Informationstechnik/Modulhandbuch_Studiengang_BSEI_2025-07-23.pdf), Schaltungstheorie [EI00130], S. 18–20.
+- [TUM – B.Sc. Elektrotechnik und Informationstechnik, Modulhandbuch 23.07.2025](https://www.cit.tum.de/fileadmin/w00byx/cit/Studium/Studiengaenge/Bachelor_Elektrotechnik_Informationstechnik/Modulhandbuch_Studiengang_BSEI_2025-07-23.pdf), Schaltungstheorie [EI00130], S. 18–20 · Last accessed: 2026-11-25
 
 The compulsory Bachelor’s core M1–M8 draws on the following KIT module groups. The detailed mapping to KIT and TUM is documented in the source curriculum.
 
