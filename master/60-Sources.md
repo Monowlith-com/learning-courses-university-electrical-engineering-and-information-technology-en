@@ -2,9 +2,9 @@
 document_id: university_electrical_engineering_en:sources
 series_id: university_electrical_engineering_en:M1-L1
 series_part: 175
-document_version: 0.1.25
+document_version: 0.1.26
 created: '2026-11-19'
-updated: '2026-11-29'
+updated: '2026-12-03'
 title: Sources
 author: Stephan Kühn
 document_type: Supporting material
@@ -112,6 +112,7 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 - [MIT OpenCourseWare, 6.002 Circuits and Electronics, Lecture 3](https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/resources/lecture-3/) · superposition and two-terminal equivalent circuits · Last accessed: 2026-11-22
 - [TU Delft, Electronics and Instrumentation, Chapter 2](https://interactivetextbooks.tudelft.nl/electronics-and-instrumentation-for-non-electrical-engineers/content/2_resistor.html) · maximum power transfer and efficiency of a two-terminal equivalent model · Last accessed: 2026-11-22
 - [OpenStax, University Physics Volume 2, § 9.5](https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power) · electrical energy and power for resistive loads · Last accessed: 2026-11-22
+- [All About Circuits – DC Network Analysis, Maximum Power Transfer Theorem](https://www.allaboutcircuits.com/textbook/direct-current/chpt-10/maximum-power-transfer-theorem/) · S4: maximum load power for resistive matching; distinction from maximum efficiency · Last accessed: 2026-12-03 · Content verified: 2026-12-03
 
 ### [M1-L5 – Capacitors, Inductors and Transient Responses](30-M01-L05.md)
 
@@ -231,6 +232,8 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 - [Steven W. Ellingson – Electromagnetics II, § 5.1 Plane Waves at Normal Incidence on a Planar Boundary](https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electro-Optics/Book%3A_Electromagnetics_II_%28Ellingson%29/05%3A_Wave_Reflection_and_Transmission/5.01%3A_Plane_Waves_at_Normal_Incidence_on_a_Planar_Boundary) · Field boundary conditions and reflection at a material interface. · Last accessed: 2026-11-22
 - [Steven W. Ellingson – Electromagnetics I, § 3.12 Voltage Reflection Coefficient](https://phys.libretexts.org/Bookshelves/Electricity_and_Magnetism/Electromagnetics_I_%28Ellingson%29/03%3A_Transmission_Lines/3.12%3A_Voltage_Reflection_Coefficient) · Voltage waves and the termination of a lossless transmission line. · Last accessed: 2026-11-22
+- [MIT OpenCourseWare – Electromagnetics and Applications, Chapter 9, § 9.1.4](https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/MIT6_013S09_chap09.pdf) · S1–S2: boundary conditions and field coefficients, equations (9.1.17–20); reflected power fraction in Example 9.1A (not its final H-field calculation) · Last accessed: 2026-12-03 · Content verified: 2026-12-03
+- [Ohio State University – Ximera, Reflection Coefficient](https://ximera.osu.edu/em/electromagnetics/waves/digInReflectionCoeff) · S3: voltage and current waves on a lossless line and load reflection coefficient, section Reflection coefficient at the load · Last accessed: 2026-12-03 · Content verified: 2026-12-03
 
 ### [M5-L1 – Signals, Systems and Linearity](30-M05-L01.md)
 
@@ -276,6 +279,7 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 - [APMonitor Dynamics and Control, First Order Plus Dead Time](https://apmonitor.com/pdc/index.php/Main/FirstOrderSystems) · [M06-L03](30-M06-L03.md): model equation, process gain, time constant and graphical selection of parameters; Note: The displayed inverse Laplace transform has an erroneous exponent; use the step response in lesson M6-L3; [M06-L06](30-M06-L06.md): analytical first-order model and the influence of process parameters. Temperature values and the Python comparison are original learning examples; Note: The displayed inverse Laplace transform has an erroneous exponent; use the step response in lesson M6-L3 · Last accessed: 2026-11-25
 - [Engineering LibreTexts, Mechatronics, § 3.3 – The First and Second Order System Responses and Associated Pole Locations](https://eng.libretexts.org/Bookshelves/Introductory_Engineering/Mechatronics%3A_Fundamentals_Design_Integration_and_Validation_%28Zhu%29/03%3A_System_Responses_and_Controls/3.03%3A_The_First_and_Second_Order_System_Responses_and_Associated_Pole_Locations) · reference for checking the response and time constant · Last accessed: 2026-11-22
+- [CBE30338 – 3.4 Fitting First Order plus Time Delay to Step Response](https://jckantor.github.io/CBE30338/03.04-Fitting-First-Order-plus-Time-Delay-to-Step-Response.html) · §§ 3.4.3.1–3.4.3.4: gain, time constant and delayed step response for a positive time constant; the piecewise code also covers the interval before the delay; no evidence for a zero time constant · Web text reviewed: 2026-12-03; direct HTTP retrieval not established · Access date unknown
 
 ### [M6-L4 – Open- and Closed-Loop Control](30-M06-L04.md)
 
@@ -325,6 +329,7 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 ### [M8-L2 – Design of the Measurement Chain and Control Plant](30-M08-L02.md)
 
 - [Åström and Murray, Feedback Systems](https://www.cds.caltech.edu/~murray/FBS/) · [M08-L02](30-M08-L02.md): chapters on dynamic models and PID control; [M08-L03](30-M08-L03.md): dynamic models, feedback control and numerical experiments; [M08-L04](30-M08-L04.md): transfer functions and linear feedback loops (overview/metadata page accessed); [M09-L05](30-M09-L05.md): Thematic relevance to lesson: S2: PI control and saturation (overview/metadata page) · Last accessed: 2026-11-22
+- [Åström and Murray – Feedback Systems, Chapter 10: PID Control (v2.10d)](https://www.cds.caltech.edu/~murray/books/AM05/pdf/am08-pid_19Jul11.pdf#page=22) · [M08-L02](30-M08-L02.md): S2: PI equation (§10.1, Eq. 10.1) and windup under actuator limits (§10.4); the course conditional integration is not the back-calculation shown there.; [M08-L03](30-M08-L03.md): S2: PI equation and windup under actuator limits (§§10.1, 10.4); not evidence for the specific Euler implementation or test values.; [M08-L04](30-M08-L04.md): S2: reference-to-output transfer function under negative unity feedback (§10.1, Eq. 10.2); the specific pole-zero cancellation and time constant are calculated in the course.; [M09-L05](30-M09-L05.md): S2: PI equation (§10.1) and windup under actuator limits (§10.4); the course conditional integration differs from the back-calculation in Fig. 10.11. · PDF text checked for subject relevance: 2026-12-03; visual inspection and independent direct retrieval not established
 - [JCGM 100:2008, Guide to the Expression of Uncertainty in Measurement](https://www.bipm.org/en/doi/10.59161/jcgm100-2008e) · measurement model, input quantities and uncertainty · Last accessed: 2026-11-22
 
 ### [M8-L3 – Simulation, Reference Values and Measurement Data](30-M08-L03.md)
@@ -399,12 +404,12 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 - [U.S. DOE – Pumped Storage Hydropower](https://www.energy.gov/cmei/water/pumped-storage-hydropower) · Pumped Storage Hydropower; Lesson relevance: pumped storage (S3: Pumped Storage) · Last accessed: 2026-11-22
 - [U.S. DOE – Hydrogen Resources](https://www.energy.gov/cmei/fuels/hydrogen-resources) · Hydrogen Resources; Lesson relevance: hydrogen storage pathway (S4: Hydrogen as a Chemical Storage Pathway) · Last accessed: 2026-11-22
-- [U.S. EIA – Utility-scale batteries and pumped storage (historical operating data, 2019)](https://www.eia.gov/todayinEnergy/detail.php?id=46756) · Utility-scale batteries and pumped storage (historical operating data, 2019); Lesson relevance: historical operating data as comparison context (S5: Comparison and Choice of System Boundary) · Last accessed: 2026-11-22
+- [U.S. EIA – Utility-scale batteries and pumped storage (historical operating data, 2019)](https://www.eia.gov/todayinEnergy/detail.php?id=46756) · Utility-scale batteries and pumped storage (historical operating data, 2019); Lesson relevance: historical operating data as comparison context (S5: Comparison and Choice of System Boundary) · Last accessed: 2026-11-22 · Indexed web-text variant reviewed: 2026-12-03; published 12 February 2021, US utility-scale storage in 2019: average monthly round-trip efficiencies of 82% (batteries) and 79% (pumped storage); not current values and no new direct retrieval evidence for the exact URL
 
 ### [M11-L4 – Storage Models and State of Charge](30-M11-L04.md)
 
-- [PyPSA – Storage: Energy balance and storage bounds](https://docs.pypsa.org/latest/user-guide/optimization/storage/) · [M11-L04](30-M11-L04.md): Storage: Energy balance and storage bounds; Reference listed for the lesson “Storage Models and State of Charge”; [M11-L05](30-M11-L05.md): Storage: Energy balance and storage bounds; Reference listed for the lesson “Case Study: Electricity Supply with Storage” · Last accessed: 2026-11-22
-- [U.S. EIA – Utility-scale batteries and pumped storage (historical operating data for 2019)](https://www.eia.gov/todayinEnergy/detail.php?id=46756) · Utility-scale batteries and pumped storage (historical operating data for 2019); Lesson relevance: historical operating context for storage (S4: Operating strategy and model limitations) · Last accessed: 2026-11-22
+- [PyPSA – Storage: Energy balance and storage bounds](https://docs.pypsa.org/latest/user-guide/optimization/storage/) · [M11-L04](30-M11-L04.md): Storage: Energy balance and storage bounds; Reference listed for the lesson “Storage Models and State of Charge”; [M11-L05](30-M11-L05.md): Storage: Energy balance and storage bounds; Reference listed for the lesson “Case Study: Electricity Supply with Storage” · Last accessed: 2026-11-22 · Web text reviewed: 2026-12-03; Storage Units section, separate charging and discharging power, StorageUnit-energy_balance with standing losses and initial/final state; excluding simultaneous charging and discharging is an additional course assumption, not imposed by this balance; new direct retrieval not established
+- [U.S. EIA – Utility-scale batteries and pumped storage (historical operating data for 2019)](https://www.eia.gov/todayinEnergy/detail.php?id=46756) · Utility-scale batteries and pumped storage (historical operating data for 2019); Lesson relevance: historical operating context for storage (S4: Operating strategy and model limitations) · Last accessed: 2026-11-22 · Indexed web-text variant reviewed: 2026-12-03; published 12 February 2021, US utility-scale storage in 2019: average monthly round-trip efficiencies of 82% (batteries) and 79% (pumped storage); not current values and no new direct retrieval evidence for the exact URL
 
 ### [M11-L5 – Case Study: Electricity Supply with Storage](30-M11-L05.md)
 
@@ -418,11 +423,13 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 ### [M12-L2 – Coupled Models and State Space](30-M12-L02.md)
 
 - [Modelica – DC machines and loss models](https://doc.modelica.org/Modelica%204.1.0/Resources/helpDymola/Modelica_Electrical_Machines_BasicMachines_DCMachines.html) · DC machines and loss models; Lesson relevance: coupled machine and loss models (S1: Three coupled storage equations) · Last accessed: 2026-11-22
+- [University of Michigan – Control Tutorials for MATLAB and Simulink, DC Motor Speed: Simulink Modeling](https://ctms.engin.umich.edu/CTMS/?example=MotorSpeed&section=SimulinkModeling) · Physical setup; equations (1), (2), (5), (6); S1: back EMF, torque constant, armature circuit and rotor balance with constant magnetic field and constant resistance · Last accessed: 2026-12-03 · Content verified: 2026-12-03
 - [Modelica – Motor cooling example](https://doc.modelica.org/Modelica%204.0.0/Resources/helpWSM/Modelica/Modelica.Electrical.Machines.Examples.DCMachines.DCPM_Cooling.html) · Motor cooling example; Lesson relevance: thermal coupling and motor cooling (S1: Three coupled storage equations) · Last accessed: 2026-11-22
 
 ### [M12-L3 – Numerical Integration and Convergence](30-M12-L03.md)
 
 - [UC Berkeley – Initial-Value Problems for Ordinary Differential Equations](https://persson.berkeley.edu/math128a/lecture_notes/math128a_lecture_notes_chapter_5.html) · Initial-Value Problems for Ordinary Differential Equations; Lesson relevance: initial-value problems (S1: Discretisation of an initial-value problem) · Last accessed: 2026-11-22
+- [Driscoll and Braun – Fundamentals of Numerical Computation, § 11.3 Absolute stability](https://tobydriscoll.net/fnc-julia/diffusion/absstab-diffusion.html) · Definition 11.3.2, Examples 11.3.4–5, 11.3.7, Fig. 11.3.2; S4: amplification factor, boundedness versus decay, stability regions · Last accessed: 2026-12-03 · Content verified: 2026-12-03
 - [Per-Olof Persson (UC Berkeley) – Chapter 5: Initial-Value Problems for Ordinary Differential Equations](https://persson.berkeley.edu/mathW128A/slides/ch5math128a.pdf) · Supplementary lecture slides (PDF text extract) on Runge–Kutta methods and convergence · Last accessed: 2026-11-25
 - [SciPy – solve_ivp: Methods and tolerances](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html) · solve_ivp: Methods and tolerances; Reference listed for the lesson “Numerical Integration and Convergence” · Last accessed: 2026-11-22
 
@@ -437,6 +444,7 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 - [NASA – Modeling and Simulation: definitions](https://public.ksc.nasa.gov/mns/ms-definitions/) · Modeling and Simulation: definitions; Reference listed for the lesson “Parameters, Sensitivity and Model Validation” · Last accessed: 2026-11-22
 - [NASA – Model credibility and assessment factors](https://public.ksc.nasa.gov/mns/ms-use/) · Model credibility and assessment factors; Lesson relevance: model credibility and validation (S5: Verification, Calibration and Empirical Validation) · Last accessed: 2026-11-22
 - [SciPy – solve_ivp](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html) · solve_ivp; Lesson relevance: numerical solution of initial-value problems (S2: Reproducible Calculation) · Last accessed: 2026-11-22
+- [NASA Software Engineering Handbook – SWE-070, Models, Simulations, Tools](https://swehb.nasa.gov/spaces/7150/pages/16449960/SWE-070%2B-%2BModels%2BSimulations%2BTools) · S5: Section 3, Guidance: separate documentation of numerical verification and intended-use validation, error estimates and validation data · Last accessed: 2026-12-03 · Content verified: 2026-12-03
 
 ### [M13-L1 – Automation Structures and Sequential Control](30-M13-L01.md)
 
@@ -456,7 +464,10 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 ### [M13-L4 – Trajectories and Axis Control](30-M13-L04.md)
 
 - [Lynch and Park – Modern Robotics, Chapter 9: Trajectory Generation](https://modernrobotics.northwestern.edu/chapters/chapter9/) · Chapter 9: Trajectory Generation; Reference listed for the lesson “Trajectories and Axis Control” · Last accessed: 2026-11-22
+- [Lynch and Park – Modern Robotics, §§ 9.1–9.2 Point-to-Point Trajectories (Part 2)](https://modernrobotics.northwestern.edu/nu-gm-book-resource/9-1-and-9-2-point-to-point-trajectories-part-2-of-2/) · [M13-L04](30-M13-L04.md) · S1: cubic and quintic time scaling, endpoint conditions for velocity and acceleration · Web transcript checked for subject relevance: 2026-12-03; independent direct retrieval not established
 - [Lynch and Park – Modern Robotics, Robot Control](https://www.cambridge.org/core/books/abs/modern-robotics/robot-control/CC6669BBB12A5AAAB2EEA55810D6498D) · Modern Robotics, Robot Control; Lesson relevance: feedback in axis control (S2: Axis Model, Feedforward and Feedback) · Last accessed: 2026-11-22
+- [Lynch and Park – Modern Robotics, § 11.4 Motion Control with Torque or Force Inputs (Part 3)](https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-4-motion-control-with-torque-or-force-inputs-part-3-of-3/) · Transcript, single-joint computed torque and model limitations; S2: torque feedforward, feedback and model error · Last accessed: 2026-12-03 · Content verified: 2026-12-03
+- [Lynch and Park – Modern Robotics, § 11.4 Motion Control with Torque or Force Inputs (Part 1)](https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-4-motion-control-with-torque-or-force-inputs-part-1-of-3/) · [M13-L04](30-M13-L04.md) · S2: single-joint PD control without gravity, homogeneous error dynamics, stability conditions; no stability guarantee for digital saturated control · Web transcript checked for subject relevance: 2026-12-03; independent direct retrieval not established
 - [Lynch and Park – Modern Robotics, Chapter 11: Robot Control](https://modernrobotics.northwestern.edu/chapters/chapter11/) · Supplementary author materials on motion control and feedforward (chapter overview) · Last accessed: 2026-11-25
 
 ### [M13-L5 – Industrial Communication and System Integration](30-M13-L05.md)
@@ -486,6 +497,7 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 - [MIT OCW 6.012 – Lectures 14–16: CMOS and switching delay](https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/pages/lecture-notes/) · Lectures 14–16: CMOS and switching delay; Reference listed for the lesson “Design and Simulation Case Study” · Last accessed: 2026-11-22
 - [University of Cambridge – SPICE Simulation of Inverter](https://www.cl.cam.ac.uk/teaching/1718/SysOnChip/materials.d/kg1-energy/zhp80186a101.html) · SPICE Simulation of Inverter; Lesson relevance: inverter simulation as methodological context (S3: Reproducible Simulation) · Last accessed: 2026-11-22
+- [Adler and Friedman – Delay and Power Expressions for a CMOS Inverter Driving a Resistive-Capacitive Load](https://www.hajim.rochester.edu/ece/sites/friedman/papers/AICSP_97.pdf#page=5) · [M14-L05](30-M14-L05.md): S2–S4: § III A–B (pp. 32–33), capacitive switching power and crossover current, § III B.2 comparison with SPICE for a different RC/technology model; not evidence for the specific course parameters or simulation. · PDF text checked for subject relevance: 2026-12-03; visual inspection and independent direct retrieval not established
 
 ### [M15-L1 – Microcontrollers, Memory and Peripherals](30-M15-L01.md)
 
@@ -584,16 +596,21 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 ### [M19-L2 – Optical Interfaces and Waveguides](30-M19-L02.md)
 
+- [Rüdiger Paschotta, RP Photonics Encyclopedia – Single-mode Fibers](https://www.rp-photonics.com/single_mode_fibers.html) · [M19-L02](30-M19-L02.md): S3/S4: single-mode guidance in step-index fibres, V-number threshold of 2.405 and cut-off wavelength · Last accessed: 2026-12-03 · Content verified: 2026-12-03
+
 - [The Fiber Optic Association – Optical Fiber for Outside Plant Networks](https://www.thefoa.org/tech/ref/OSP/fiber.html) · [M19-L02](30-M19-L02.md): Optical Fiber for Outside Plant Networks; Thematic relevance to lesson: S3: The Waveguide as a System of Modes; [M19-L04](30-M19-L04.md): Optical Fiber for Outside Plant Networks; Thematic relevance to lesson: S2: Attenuation as a Power Budget; [M19-L05](30-M19-L05.md): Optical Fiber for Outside Plant Networks; Thematic relevance to lesson: S2: Two Independent Design Criteria · Last accessed: 2026-11-22
 
 ### [M19-L3 – Light Sources and Optical Detectors](30-M19-L03.md)
 
 - [MIT OpenCourseWare – Modern Optics Project Laboratory](https://ocw.mit.edu/courses/6-161-modern-optics-project-laboratory-fall-2005/) · Thematic relevance to lesson: S2: LEDs and the Laser Principle (overview/metadata page) · Last accessed: 2026-11-22
 - [EPFL – Quantum Efficiency: Photodiodes and Their Responsivity](https://graphsearch.epfl.ch/en/lecture/0_pj0kawwg) · [M19-L03](30-M19-L03.md): Quantum Efficiency: Photodiodes and Their Responsivity; Reference listed for the lesson “Light Sources and Optical Detectors”; [M19-L05](30-M19-L05.md): Quantum Efficiency: Photodiodes and Their Responsivity; Reference listed for the lesson “Case Study: Fibre Link or Optical Sensor” · Last accessed: 2026-11-22
+- [Rüdiger Paschotta – RP Photonics Encyclopedia, Responsivity](https://www.rp-photonics.com/responsivity.html) · S3: section What is a Responsivity? photocurrent per optical power, relationship to quantum efficiency and photon energy, and internal current multiplication · Last accessed: 2026-12-03 · Content verified: 2026-12-03
 
 ### [M19-L4 – Modulation, Fibre Attenuation and Dispersion](30-M19-L04.md)
 
-- [The Fiber Optic Association – Fiber Optic Data Links](https://www.thefoa.org/tech/ref/appln/datalink.html) · [M19-L04](30-M19-L04.md): Fiber Optic Data Links; Thematic relevance to lesson: S1: Information on an Optical Carrier; [M19-L05](30-M19-L05.md): Fiber Optic Data Links; Thematic relevance to lesson: S2: Two Independent Design Criteria · Last accessed: 2026-11-22
+- [Rüdiger Paschotta, RP Photonics Encyclopedia – Chromatic Dispersion](https://www.rp-photonics.com/chromatic_dispersion.html) · [M19-L04](30-M19-L04.md): S3: dispersion parameter, group delay and pulse broadening without initial chirp; [M19-L05](30-M19-L05.md): S2: physical background of chromatic delay spread; not evidence for the chosen model limit or bit error rate · Last accessed: 2026-12-03 · Content verified: 2026-12-03
+
+- [The Fiber Optic Association – Fiber Optic Data Links](https://www.thefoa.org/tech/ref/appln/datalink.html) · [M19-L04](30-M19-L04.md): Fiber Optic Data Links; Thematic relevance to lesson: S1: Information on an Optical Carrier; [M19-L05](30-M19-L05.md): Fiber Optic Data Links; Thematic relevance to lesson: S2: Two Independent Design Criteria; [M19-L04](30-M19-L04.md): Sections Loss Budgets and Dispersion: summation of fibre, connector and splice losses; pulse spreading and bandwidth limitations; [M19-L05](30-M19-L05.md): Sections Power Budget, Loss Budgets and Dispersion: power budget and additional bandwidth limitations; no universal BER threshold · Last accessed: 2026-12-03 · Content verified: 2026-12-03
 
 ### [M19-L5 – Case Study: Fibre Link or Optical Sensor](30-M19-L05.md)
 
@@ -747,9 +764,13 @@ For M31: ETH Zurich, Projects and Master’s Thesis (internal Monowlith curricul
 
 ### [M26-L4 – Finite-Horizon Optimal Control with Input Constraints](30-M26-L04.md)
 
+- [ETH Zurich, Automatic Control Laboratory – Control synthesis](https://control.ee.ethz.ch/research/theory/control-of-constrained-hybrid-systems/control-synthesis.html) · [M26-L04](30-M26-L04.md): Section Model Predictive Control: finite optimisation horizon, model-based costs and constraints; [M26-L05](30-M26-L05.md): Section Model Predictive Control: first control move, repeated optimisation; suitable terminal costs and sets as ingredients for stability; [M26-L06](30-M26-L06.md): Section Model Predictive Control: applying the first control move and repeatedly optimising; methodological background, not validation of the project-specific simulation · Last accessed: 2026-12-03 · Content verified: 2026-12-03
+
 - [Rawlings, Mayne, Diehl – Model Predictive Control: Theory, Computation, and Design, 2nd edition, book website](https://sites.engineering.ucsb.edu/~jbraw/mpc/index.html) · [M26-L04](30-M26-L04.md): Model Predictive Control: Theory, Computation, and Design, 2nd edition, book website (overview/index page); Thematic relevance to lesson: S1: Cost and horizon; [M26-L05](30-M26-L05.md): Model Predictive Control: Theory, Computation, and Design, 2nd edition, book website (overview/index page); Thematic relevance to lesson: S3: Recursive feasibility and stability; [M26-L06](30-M26-L06.md): Thematic relevance to lesson: S2: Two controllers and objective function (overview/metadata page) · Last accessed: 2026-11-22
 
 ### [M26-L5 – Model Predictive Control: Receding Horizon, Constraints and Limits of Robustness](30-M26-L05.md)
+
+- [Russ Tedrake, MIT – Underactuated Robotics: Trajectory Optimization](https://underactuated.mit.edu/trajopt.html?chapter=drake) · Sections Recursive feasibility and MPC and Lyapunov functions: terminal equilibrium constraint under nominal assumptions and cost decrease · Last accessed: 2026-12-03 · Content verified: 2026-12-03
 
 
 ### [M26-L6 – Specialisation Project: Comparing Linear Control and MPC for a Thermal System under Disturbances](30-M26-L06.md)
